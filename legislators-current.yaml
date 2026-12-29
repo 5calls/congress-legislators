@@ -1318,6 +1318,9 @@
     party: Republican
     url: https://aderholt.house.gov
     rss_url: http://aderholt.house.gov/common/rss//index.cfm?rss=20
+    office: 272 Cannon House Office Building
+    address: 272 Cannon House Office Building Washington DC 20515-0104
+    phone: 202-225-4876
 - id:
     bioguide: B001230
     thomas: '01558'
@@ -1667,6 +1670,9 @@
     party: Republican
     url: https://bilirakis.house.gov
     rss_url: http://bilirakis.house.gov/index.php?format=feed&amp;type=rss
+    office: 2408 Rayburn House Office Building
+    address: 2408 Rayburn House Office Building Washington DC 20515-0912
+    phone: 202-225-5755
   family:
   - name: Michael Bilirakis
     relation: son
@@ -1857,6 +1863,9 @@
     party: Democrat
     url: https://bishop.house.gov
     rss_url: http://bishop.house.gov/rss.xml
+    office: 2407 Rayburn House Office Building
+    address: 2407 Rayburn House Office Building Washington DC 20515-1002
+    phone: 202-225-3631
 - id:
     bioguide: B001243
     thomas: '01748'
@@ -2341,6 +2350,9 @@
     party: Republican
     url: https://calvert.house.gov
     rss_url: http://calvert.house.gov/news/rss.aspx
+    office: 2205 Rayburn House Office Building
+    address: 2205 Rayburn House Office Building Washington DC 20515-0540
+    phone: 202-225-1986
 - id:
     bioguide: C001047
     thomas: '01676'
@@ -2613,6 +2625,9 @@
     party: Democrat
     url: https://carson.house.gov
     rss_url: http://carson.house.gov/index.php?option=com_bca-rss-syndicator&amp;feed_id=1
+    office: 2135 Rayburn House Office Building
+    address: 2135 Rayburn House Office Building Washington DC 20515-1407
+    phone: 202-225-4011
   family:
   - name: Julia Carson
     relation: grandson
@@ -2772,6 +2787,9 @@
     party: Republican
     url: https://carter.house.gov
     rss_url: http://carter.house.gov/common/rss/?rss=40
+    office: 2208 Rayburn House Office Building
+    address: 2208 Rayburn House Office Building Washington DC 20515-4331
+    phone: 202-225-3864
 - id:
     bioguide: C001066
     thomas: '01839'
@@ -2914,6 +2932,9 @@
     party: Democrat
     url: https://castor.house.gov
     rss_url: http://castor.house.gov/news/rss.aspx
+    office: 2188 Rayburn House Office Building
+    address: 2188 Rayburn House Office Building Washington DC 20515-0914
+    phone: 202-225-3376
 - id:
     bioguide: C001080
     thomas: '01970'
@@ -3049,6 +3070,9 @@
     party: Democrat
     url: https://chu.house.gov
     rss_url: http://chu.house.gov/rss.xml
+    office: 2423 Rayburn House Office Building
+    address: 2423 Rayburn House Office Building Washington DC 20515-0528
+    phone: 202-225-5464
 - id:
     bioguide: C001067
     thomas: '01864'
@@ -3191,6 +3215,9 @@
     party: Democrat
     url: https://clarke.house.gov
     rss_url: http://clarke.house.gov/news/rss.aspx
+    office: 2058 Rayburn House Office Building
+    address: 2058 Rayburn House Office Building Washington DC 20515-3209
+    phone: 202-225-6231
 - id:
     bioguide: C001061
     thomas: '01790'
@@ -3339,6 +3366,9 @@
     party: Democrat
     url: https://cleaver.house.gov
     rss_url: http://cleaver.house.gov/rss.xml
+    office: 2217 Rayburn House Office Building
+    address: 2217 Rayburn House Office Building Washington DC 20515-2505
+    phone: 202-225-4535
 - id:
     bioguide: C000537
     thomas: '00208'
@@ -3539,6 +3569,9 @@
     party: Democrat
     url: https://clyburn.house.gov
     rss_url: http://clyburn.house.gov/rss.xml
+    office: 274 Cannon House Office Building
+    address: 274 Cannon House Office Building Washington DC 20515-4006
+    phone: 202-225-3315
   family:
   - name: George Washington Murray
     relation: relative
@@ -3697,6 +3730,9 @@
     party: Republican
     url: https://cole.house.gov
     rss_url: http://cole.house.gov/rss.xml
+    office: 2207 Rayburn House Office Building
+    address: 2207 Rayburn House Office Building Washington DC 20515-3604
+    phone: 202-225-6165
 - id:
     bioguide: C001059
     thomas: '01774'
@@ -3844,6 +3880,9 @@
     party: Democrat
     url: https://costa.house.gov
     rss_url: http://costa.house.gov/index.php?format=feed&amp;type=rss
+    office: 2081 Rayburn House Office Building
+    address: 2081 Rayburn House Office Building Washington DC 20515-0521
+    phone: 202-225-3341
 - id:
     bioguide: C001069
     thomas: '01836'
@@ -3985,6 +4024,9 @@
     party: Democrat
     url: https://courtney.house.gov
     rss_url: http://courtney.house.gov/index.php?format=feed&amp;type=rss
+    office: 2449 Rayburn House Office Building
+    address: 2449 Rayburn House Office Building Washington DC 20515-0702
+    phone: 202-225-2076
 - id:
     bioguide: C000880
     thomas: '00250'
@@ -4212,6 +4254,9 @@
     party: Republican
     url: https://crawford.house.gov
     rss_url: http://crawford.house.gov/news/rss.aspx
+    office: 2422 Rayburn House Office Building
+    address: 2422 Rayburn House Office Building Washington DC 20515-0401
+    phone: 202-225-4076
 - id:
     bioguide: C001063
     thomas: '01807'
@@ -4359,6 +4404,9 @@
     party: Democrat
     url: https://cuellar.house.gov
     rss_url: http://cuellar.house.gov/news/rss.aspx
+    office: 2308 Rayburn House Office Building
+    address: 2308 Rayburn House Office Building Washington DC 20515-4328
+    phone: 202-225-1640
 - id:
     bioguide: D000216
     thomas: '00281'
@@ -4551,6 +4599,9 @@
     party: Democrat
     url: https://delauro.house.gov
     rss_url: http://delauro.house.gov/index.php?format=feed&amp;type=rss
+    office: 2413 Rayburn House Office Building
+    address: 2413 Rayburn House Office Building Washington DC 20515-0703
+    phone: 202-225-3661
 - id:
     bioguide: D000600
     thomas: '01717'
@@ -4706,6 +4757,9 @@
     party: Republican
     url: https://mariodiazbalart.house.gov
     rss_url: http://mariodiazbalart.house.gov/rss.xml
+    office: 374 Cannon House Office Building
+    address: 374 Cannon House Office Building Washington DC 20515-0926
+    phone: 202-225-4211
   family:
   - name: Lincoln Diaz Balart
     relation: brother
@@ -4837,6 +4891,9 @@
     party: Republican
     url: https://fleischmann.house.gov
     rss_url: http://fleischmann.house.gov/rss.xml
+    office: 2187 Rayburn House Office Building
+    address: 2187 Rayburn House Office Building Washington DC 20515-4203
+    phone: 202-225-3271
 - id:
     bioguide: G000559
     thomas: '01973'
@@ -4971,6 +5028,9 @@
     party: Democrat
     url: https://garamendi.house.gov
     rss_url: http://garamendi.house.gov/rss.xml
+    office: 2108 Rayburn House Office Building
+    address: 2108 Rayburn House Office Building Washington DC 20515-0508
+    phone: 202-225-1880
 - id:
     bioguide: G000565
     thomas: '01992'
@@ -5098,6 +5158,9 @@
     party: Republican
     url: https://gosar.house.gov
     rss_url: http://gosar.house.gov/rss.xml
+    office: 2057 Rayburn House Office Building
+    address: 2057 Rayburn House Office Building Washington DC 20515-0309
+    phone: 202-225-2315
 - id:
     bioguide: G000386
     thomas: '00457'
@@ -5357,6 +5420,9 @@
     party: Republican
     url: https://morgangriffith.house.gov
     rss_url: http://morgangriffith.house.gov/news/rss.aspx
+    office: 2110 Rayburn House Office Building
+    address: 2110 Rayburn House Office Building Washington DC 20515-4609
+    phone: 202-225-3861
 - id:
     bioguide: G000558
     thomas: '01922'
@@ -5491,6 +5557,9 @@
     party: Republican
     url: https://guthrie.house.gov
     rss_url: http://guthrie.house.gov/common/rss/?rss=24
+    office: 2161 Rayburn House Office Building
+    address: 2161 Rayburn House Office Building Washington DC 20515-1702
+    phone: 202-225-3501
 - id:
     bioguide: H001052
     thomas: '02026'
@@ -5617,6 +5686,9 @@
     party: Republican
     url: https://harris.house.gov
     rss_url: http://harris.house.gov/rss.xml
+    office: 1536 Longworth House Office Building
+    address: 1536 Longworth House Office Building Washington DC 20515-2001
+    phone: 202-225-5311
 - id:
     bioguide: H001046
     thomas: '01937'
@@ -5836,6 +5908,9 @@
     party: Democrat
     url: https://himes.house.gov
     rss_url: http://himes.house.gov/rss.xml
+    office: 2300 Rayburn House Office Building
+    address: 2300 Rayburn House Office Building Washington DC 20515-0704
+    phone: 202-225-5541
 - id:
     bioguide: H001042
     thomas: '01844'
@@ -6140,6 +6215,9 @@
     party: Democrat
     url: https://hankjohnson.house.gov
     rss_url: http://hankjohnson.house.gov/rss.xml
+    office: 2240 Rayburn House Office Building
+    address: 2240 Rayburn House Office Building Washington DC 20515-1004
+    phone: 202-225-1605
 - id:
     bioguide: J000293
     thomas: '02086'
@@ -6347,6 +6425,9 @@
     party: Republican
     url: https://jordan.house.gov
     rss_url: http://jordan.house.gov/news/rss.aspx
+    office: 2056 Rayburn House Office Building
+    address: 2056 Rayburn House Office Building Washington DC 20515-3504
+    phone: 202-225-2676
 - id:
     bioguide: K000009
     thomas: '00616'
@@ -6562,6 +6643,9 @@
     party: Democrat
     url: https://kaptur.house.gov
     rss_url: http://kaptur.house.gov/index.php?format=feed&amp;type=rss
+    office: 2314 Rayburn House Office Building
+    address: 2314 Rayburn House Office Building Washington DC 20515-3509
+    phone: 202-225-4146
 - id:
     bioguide: K000375
     thomas: '02025'
@@ -6689,6 +6773,9 @@
     party: Democrat
     url: https://keating.house.gov
     rss_url: http://keating.house.gov/index.php?format=feed&amp;type=rss
+    office: 2470 Rayburn House Office Building
+    address: 2470 Rayburn House Office Building Washington DC 20515-2109
+    phone: 202-225-3111
 - id:
     bioguide: K000376
     thomas: '02051'
@@ -6815,6 +6902,9 @@
     party: Republican
     url: https://kelly.house.gov
     rss_url: http://kelly.house.gov/rss.xml
+    office: 1707 Longworth House Office Building
+    address: 1707 Longworth House Office Building Washington DC 20515-3816
+    phone: 202-225-5406
 - id:
     bioguide: L000575
     thomas: '02050'
@@ -7067,6 +7157,9 @@
     party: Democrat
     url: https://larsen.house.gov
     rss_url: http://larsen.house.gov/rss.xml
+    office: 2163 Rayburn House Office Building
+    address: 2163 Rayburn House Office Building Washington DC 20515-4702
+    phone: 202-225-2605
 - id:
     bioguide: L000566
     thomas: '01885'
@@ -7209,6 +7302,9 @@
     party: Republican
     url: https://latta.house.gov
     rss_url: http://latta.house.gov/news/rss.aspx
+    office: 2307 Rayburn House Office Building
+    address: 2307 Rayburn House Office Building Washington DC 20515-3505
+    phone: 202-225-6405
   family:
   - name: 'Delbert L. Latta '
     relation: son
@@ -7455,6 +7551,9 @@
     party: Democrat
     url: https://lofgren.house.gov
     rss_url: http://lofgren.house.gov/index.php?format=feed&amp;type=rss
+    office: 1401 Longworth House Office Building
+    address: 1401 Longworth House Office Building Washington DC 20515-0518
+    phone: 202-225-3072
 - id:
     bioguide: L000491
     thomas: '00711'
@@ -7641,6 +7740,9 @@
     party: Republican
     url: https://lucas.house.gov
     rss_url: http://lucas.house.gov/rss.xml
+    office: 2405 Rayburn House Office Building
+    address: 2405 Rayburn House Office Building Washington DC 20515-3603
+    phone: 202-225-5565
 - id:
     bioguide: L000570
     thomas: '01939'
@@ -7924,6 +8026,9 @@
     party: Democrat
     url: https://lynch.house.gov
     rss_url: http://lynch.house.gov/rss.xml
+    office: 2109 Rayburn House Office Building
+    address: 2109 Rayburn House Office Building Washington DC 20515-2108
+    phone: 202-225-8273
 - id:
     bioguide: M000133
     thomas: '00735'
@@ -8283,6 +8388,9 @@
     party: Democrat
     url: https://matsui.house.gov
     rss_url: http://matsui.house.gov/index.php?format=feed&amp;type=rss
+    office: 2409 Rayburn House Office Building
+    address: 2409 Rayburn House Office Building Washington DC 20515-0507
+    phone: 202-225-7163
   family:
   - name: Robert Matsui
     relation: wife
@@ -8421,6 +8529,9 @@
     party: Republican
     url: https://mcclintock.house.gov
     rss_url: http://mcclintock.house.gov/atom.xml
+    office: 2206 Rayburn House Office Building
+    address: 2206 Rayburn House Office Building Washington DC 20515-0505
+    phone: 202-225-2511
 - id:
     bioguide: M001143
     thomas: '01653'
@@ -8583,6 +8694,9 @@
     party: Democrat
     url: https://mccollum.house.gov
     rss_url: http://mccollum.house.gov/rss.xml
+    office: 2426 Rayburn House Office Building
+    address: 2426 Rayburn House Office Building Washington DC 20515-2304
+    phone: 202-225-6631
 - id:
     bioguide: M000312
     thomas: '01504'
@@ -8758,6 +8872,9 @@
     party: Democrat
     url: https://mcgovern.house.gov
     rss_url: http://mcgovern.house.gov/common/rss/?rss=15
+    office: 370 Cannon House Office Building
+    address: 370 Cannon House Office Building Washington DC 20515-2102
+    phone: 202-225-6101
 - id:
     bioguide: M001137
     thomas: '01506'
@@ -8932,6 +9049,9 @@
     party: Democrat
     url: https://meeks.house.gov
     rss_url: http://meeks.house.gov/rss.xml
+    office: 2310 Rayburn House Office Building
+    address: 2310 Rayburn House Office Building Washington DC 20515-3205
+    phone: 202-225-3461
 - id:
     bioguide: M001160
     thomas: '01811'
@@ -9079,6 +9199,9 @@
     party: Democrat
     url: https://gwenmoore.house.gov
     rss_url: http://gwenmoore.house.gov/common/rss/index.cfm?rss=49
+    office: 2252 Rayburn House Office Building
+    address: 2252 Rayburn House Office Building Washington DC 20515-4904
+    phone: 202-225-4572
 - id:
     bioguide: M000934
     thomas: '01507'
@@ -9680,6 +9803,9 @@
     party: Democrat
     url: https://neal.house.gov
     rss_url: http://neal.house.gov/index.php?format=feed&amp;type=rss
+    office: 372 Cannon House Office Building
+    address: 372 Cannon House Office Building Washington DC 20515-2101
+    phone: 202-225-5601
 - id:
     bioguide: P000034
     thomas: '00887'
@@ -9886,6 +10012,9 @@
     party: Democrat
     url: https://pallone.house.gov
     rss_url: http://pallone.house.gov/rss.xml
+    office: 2107 Rayburn House Office Building
+    address: 2107 Rayburn House Office Building Washington DC 20515-3006
+    phone: 202-225-4671
 - id:
     bioguide: P000603
     thomas: '02082'
@@ -10090,6 +10219,9 @@
     party: Democrat
     url: https://pingree.house.gov
     rss_url: http://pingree.house.gov/index.php?format=feed&amp;type=rss
+    office: 2354 Rayburn House Office Building
+    address: 2354 Rayburn House Office Building Washington DC 20515-1901
+    phone: 202-225-6116
 - id:
     bioguide: Q000023
     thomas: '01967'
@@ -10224,6 +10356,9 @@
     party: Democrat
     url: https://quigley.house.gov
     rss_url: http://quigley.house.gov/index.php?format=feed&amp;type=rss
+    office: 2083 Rayburn House Office Building
+    address: 2083 Rayburn House Office Building Washington DC 20515-1305
+    phone: 202-225-4061
 - id:
     bioguide: R000395
     thomas: '00977'
@@ -10446,6 +10581,9 @@
     party: Republican
     url: https://halrogers.house.gov
     rss_url: http://halrogers.house.gov/news/rss.aspx
+    office: 2406 Rayburn House Office Building
+    address: 2406 Rayburn House Office Building Washington DC 20515-1705
+    phone: 202-225-4601
 - id:
     bioguide: R000575
     thomas: '01704'
@@ -10601,6 +10739,9 @@
     party: Republican
     url: https://mikerogers.house.gov
     rss_url: http://mikerogers.house.gov/rss.xml
+    office: 2469 Rayburn House Office Building
+    address: 2469 Rayburn House Office Building Washington DC 20515-0103
+    phone: 202-225-3261
 - id:
     bioguide: S001176
     thomas: '01892'
@@ -10772,6 +10913,9 @@
     party: Republican
     url: https://scalise.house.gov
     rss_url: http://scalise.house.gov/rss.xml
+    office: 266 Cannon House Office Building
+    address: 266 Cannon House Office Building Washington DC 20515-1801
+    phone: 202-225-3015
 - id:
     bioguide: S001150
     lis: S427
@@ -11229,6 +11373,9 @@
     party: Republican
     url: https://austinscott.house.gov
     rss_url: http://austinscott.house.gov/index.php?format=feed&amp;type=rss
+    office: 2185 Rayburn House Office Building
+    address: 2185 Rayburn House Office Building Washington DC 20515-1008
+    phone: 202-225-6531
 - id:
     bioguide: S000185
     thomas: '01037'
@@ -11416,6 +11563,9 @@
     party: Democrat
     url: https://bobbyscott.house.gov
     rss_url: http://www.house.gov/index.php?format=feed&amp;type=rss
+    office: 2328 Rayburn House Office Building
+    address: 2328 Rayburn House Office Building Washington DC 20515-4603
+    phone: 202-225-8351
 - id:
     bioguide: S001184
     thomas: '02056'
@@ -11642,6 +11792,9 @@
     party: Democrat
     url: https://sewell.house.gov
     rss_url: http://sewell.house.gov/rss.xml
+    office: 1035 Longworth House Office Building
+    address: 1035 Longworth House Office Building Washington DC 20515-0107
+    phone: 202-225-2665
 - id:
     bioguide: S000344
     thomas: '01526'
@@ -11816,6 +11969,9 @@
     party: Democrat
     url: https://sherman.house.gov
     rss_url: http://bradsherman.house.gov/press-releases-and-columns/rss.shtml
+    office: 2365 Rayburn House Office Building
+    address: 2365 Rayburn House Office Building Washington DC 20515-0532
+    phone: 202-225-5911
 - id:
     bioguide: S001148
     thomas: '01590'
@@ -11985,6 +12141,9 @@
     party: Republican
     url: https://simpson.house.gov
     rss_url: http://simpson.house.gov/news/rss.aspx
+    office: 2084 Rayburn House Office Building
+    address: 2084 Rayburn House Office Building Washington DC 20515-1202
+    phone: 202-225-5531
 - id:
     bioguide: S000510
     thomas: '01528'
@@ -12158,6 +12317,9 @@
     party: Democrat
     url: https://adamsmith.house.gov
     rss_url: http://www.house.gov/news/rss.aspx
+    office: 2264 Rayburn House Office Building
+    address: 2264 Rayburn House Office Building Washington DC 20515-4709
+    phone: 202-225-8901
 - id:
     bioguide: S001172
     thomas: '01860'
@@ -12299,6 +12461,9 @@
     party: Republican
     url: https://adriansmith.house.gov
     rss_url: http://adriansmith.house.gov/rss.xml
+    office: 502 Cannon House Office Building
+    address: 502 Cannon House Office Building Washington DC 20515-2703
+    phone: 202-225-6435
 - id:
     bioguide: S000522
     thomas: '01071'
@@ -12523,6 +12688,9 @@
     party: Republican
     url: https://chrissmith.house.gov
     rss_url: http://chrissmith.house.gov/news/rss.aspx
+    office: 2373 Rayburn House Office Building
+    address: 2373 Rayburn House Office Building Washington DC 20515-3004
+    phone: 202-225-3765
 - id:
     bioguide: S001156
     thomas: '01757'
@@ -12679,6 +12847,9 @@
     party: Democrat
     url: https://lindasanchez.house.gov
     rss_url: http://lindasanchez.house.gov/index.php?format=feed&amp;type=rss
+    office: 2309 Rayburn House Office Building
+    address: 2309 Rayburn House Office Building Washington DC 20515-0541
+    phone: 202-225-6676
   family:
   - name: Loretta Sanchez
     relation: sister
@@ -12868,6 +13039,9 @@
     party: Democrat
     url: https://benniethompson.house.gov
     rss_url: http://benniethompson.house.gov/index.php?format=feed&amp;type=rss
+    office: 2466 Rayburn House Office Building
+    address: 2466 Rayburn House Office Building Washington DC 20515-2402
+    phone: 202-225-5876
 - id:
     bioguide: T000467
     thomas: '01952'
@@ -13002,6 +13176,9 @@
     party: Republican
     url: https://thompson.house.gov
     rss_url: http://thompson.house.gov/rss.xml
+    office: 400 Cannon House Office Building
+    address: 400 Cannon House Office Building Washington DC 20515-3815
+    phone: 202-225-5121
 - id:
     bioguide: T000250
     thomas: '01534'
@@ -13250,6 +13427,9 @@
     party: Democrat
     url: https://tonko.house.gov
     rss_url: http://tonko.house.gov/rss/press-releases.xml
+    office: 2306 Rayburn House Office Building
+    address: 2306 Rayburn House Office Building Washington DC 20515-3220
+    phone: 202-225-5076
 - id:
     bioguide: V000128
     thomas: '01729'
@@ -13501,6 +13681,9 @@
     party: Republican
     url: https://walberg.house.gov
     rss_url: http://walberg.house.gov/news/rss.aspx
+    office: 2266 Rayburn House Office Building
+    address: 2266 Rayburn House Office Building Washington DC 20515-2205
+    phone: 202-225-6276
 - id:
     bioguide: W000797
     thomas: '01777'
@@ -13648,6 +13831,9 @@
     party: Democrat
     url: https://wassermanschultz.house.gov
     rss_url: http://wassermanschultz.house.gov/atom.xml
+    office: 270 Cannon House Office Building
+    address: 270 Cannon House Office Building Washington DC 20515-0920
+    phone: 202-225-7931
 - id:
     bioguide: W000187
     thomas: '01205'
@@ -13839,6 +14025,9 @@
     party: Democrat
     url: https://waters.house.gov
     rss_url: http://waters.house.gov/news/rss.aspx
+    office: 2221 Rayburn House Office Building
+    address: 2221 Rayburn House Office Building Washington DC 20515-0543
+    phone: 202-225-2201
 - id:
     bioguide: W000800
     thomas: '01879'
@@ -14127,6 +14316,9 @@
     party: Republican
     url: https://joewilson.house.gov
     rss_url: http://joewilson.house.gov/news/rss.aspx
+    office: 1436 Longworth House Office Building
+    address: 1436 Longworth House Office Building Washington DC 20515-4002
+    phone: 202-225-2452
 - id:
     bioguide: W000809
     thomas: '01991'
@@ -14253,6 +14445,9 @@
     party: Republican
     url: https://womack.house.gov
     rss_url: http://womack.house.gov/news/rss.aspx
+    office: 2183 Rayburn House Office Building
+    address: 2183 Rayburn House Office Building Washington DC 20515-0403
+    phone: 202-225-4301
 - id:
     bioguide: W000779
     thomas: '01247'
@@ -14605,6 +14800,9 @@
     party: Democrat
     url: https://bonamici.house.gov
     rss_url: http://bonamici.house.gov/rss.xml
+    office: 2231 Rayburn House Office Building
+    address: 2231 Rayburn House Office Building Washington DC 20515-3701
+    phone: 202-225-0855
 - id:
     bioguide: D000617
     govtrack: 412505
@@ -14731,6 +14929,9 @@
     party: Democrat
     url: https://delbene.house.gov
     rss_url: http://delbene.house.gov/rss.xml
+    office: 2311 Rayburn House Office Building
+    address: 2311 Rayburn House Office Building Washington DC 20515-4701
+    phone: 202-225-6311
 - id:
     lis: S353
     thomas: '02173'
@@ -14949,6 +15150,9 @@
     party: Democrat
     url: https://foster.house.gov
     rss_url: http://foster.house.gov/rss.xml
+    office: 2304 Rayburn House Office Building
+    address: 2304 Rayburn House Office Building Washington DC 20515-1311
+    phone: 202-225-3515
 - id:
     bioguide: T000468
     thomas: '01940'
@@ -15069,6 +15273,9 @@
     party: Democrat
     url: https://titus.house.gov
     rss_url: http://titus.house.gov/rss.xml
+    office: 2370 Rayburn House Office Building
+    address: 2370 Rayburn House Office Building Washington DC 20515-2801
+    phone: 202-225-5965
 - id:
     govtrack: 412508
     bioguide: C001095
@@ -15258,6 +15465,9 @@
     party: Democrat
     url: https://huffman.house.gov
     rss_url: http://huffman.house.gov/rss.xml
+    office: 2330 Rayburn House Office Building
+    address: 2330 Rayburn House Office Building Washington DC 20515-0502
+    phone: 202-225-5161
 - id:
     govtrack: 412512
     bioguide: B001287
@@ -15372,6 +15582,9 @@
     party: Democrat
     url: https://bera.house.gov
     rss_url: http://bera.house.gov/rss.xml
+    office: 172 Cannon House Office Building
+    address: 172 Cannon House Office Building Washington DC 20515-0503
+    phone: 202-225-5716
 - id:
     govtrack: 412519
     bioguide: R000599
@@ -15485,6 +15698,9 @@
     party: Democrat
     url: https://ruiz.house.gov
     rss_url: http://ruiz.house.gov/rss.xml
+    office: 2371 Rayburn House Office Building
+    address: 2371 Rayburn House Office Building Washington DC 20515-0525
+    phone: 202-225-5330
 - id:
     govtrack: 412520
     bioguide: T000472
@@ -15598,6 +15814,9 @@
     party: Democrat
     url: https://takano.house.gov
     rss_url: http://takano.house.gov/rss.xml
+    office: 2078 Rayburn House Office Building
+    address: 2078 Rayburn House Office Building Washington DC 20515-0539
+    phone: 202-225-2305
 - id:
     govtrack: 412522
     bioguide: V000130
@@ -15712,6 +15931,9 @@
     party: Democrat
     url: https://vargas.house.gov
     rss_url: http://vargas.house.gov/rss.xml
+    office: 2467 Rayburn House Office Building
+    address: 2467 Rayburn House Office Building Washington DC 20515-0552
+    phone: 202-225-8045
 - id:
     govtrack: 412523
     bioguide: P000608
@@ -15827,6 +16049,9 @@
     party: Democrat
     url: https://scottpeters.house.gov
     rss_url: http://scottpeters.house.gov/rss.xml
+    office: 2369 Rayburn House Office Building
+    address: 2369 Rayburn House Office Building Washington DC 20515-0550
+    phone: 202-225-0508
 - id:
     govtrack: 412529
     bioguide: F000462
@@ -15943,6 +16168,9 @@
     party: Democrat
     url: https://frankel.house.gov
     rss_url: http://frankel.house.gov/rss.xml
+    office: 2305 Rayburn House Office Building
+    address: 2305 Rayburn House Office Building Washington DC 20515-0923
+    phone: 202-225-9890
 - id:
     govtrack: 412533
     bioguide: D000622
@@ -16544,6 +16772,9 @@
     party: Democrat
     url: https://meng.house.gov
     rss_url: http://meng.house.gov/rss.xml
+    office: 2468 Rayburn House Office Building
+    address: 2468 Rayburn House Office Building Washington DC 20515-3206
+    phone: 202-225-2601
 - id:
     govtrack: 412561
     bioguide: J000294
@@ -16673,6 +16904,9 @@
     party: Democrat
     url: https://jeffries.house.gov
     rss_url: http://jeffries.house.gov/rss.xml
+    office: 2267 Rayburn House Office Building
+    address: 2267 Rayburn House Office Building Washington DC 20515-3208
+    phone: 202-225-5936
 - id:
     govtrack: 412565
     bioguide: B001281
@@ -16787,6 +17021,9 @@
     party: Democrat
     url: https://beatty.house.gov
     rss_url: http://beatty.house.gov/rss.xml
+    office: 2079 Rayburn House Office Building
+    address: 2079 Rayburn House Office Building Washington DC 20515-3503
+    phone: 202-225-4324
 - id:
     govtrack: 412566
     bioguide: J000295
@@ -16902,6 +17139,9 @@
     party: Republican
     url: https://joyce.house.gov
     rss_url: http://joyce.house.gov/rss/press-releases.xml
+    office: 2065 Rayburn House Office Building
+    address: 2065 Rayburn House Office Building Washington DC 20515-3514
+    phone: 202-225-5731
 - id:
     bioguide: C001098
     thomas: '02175'
@@ -17080,6 +17320,9 @@
     party: Republican
     url: https://weber.house.gov
     rss_url: http://weber.house.gov/rss.xml
+    office: 174 Cannon House Office Building
+    address: 174 Cannon House Office Building Washington DC 20515-4314
+    phone: 202-225-2831
 - id:
     govtrack: 412576
     bioguide: C001091
@@ -17194,6 +17437,9 @@
     party: Democrat
     url: https://castro.house.gov
     rss_url: http://castro.house.gov/rss.xml
+    office: 2111 Rayburn House Office Building
+    address: 2111 Rayburn House Office Building Washington DC 20515-4320
+    phone: 202-225-3236
 - id:
     govtrack: 412578
     bioguide: W000816
@@ -17309,6 +17555,9 @@
     party: Republican
     url: https://williams.house.gov
     rss_url: http://williams.house.gov/rss.xml
+    office: 2336 Rayburn House Office Building
+    address: 2336 Rayburn House Office Building Washington DC 20515-4325
+    phone: 202-225-9896
 - id:
     bioguide: K000384
     thomas: '02176'
@@ -17489,6 +17738,9 @@
     party: Democrat
     url: https://pocan.house.gov
     rss_url: http://pocan.house.gov/rss.xml
+    office: 1026 Longworth House Office Building
+    address: 1026 Longworth House Office Building Washington DC 20515-4902
+    phone: 202-225-2906
 - id:
     bioguide: S001195
     thomas: '02191'
@@ -17604,6 +17856,9 @@
     party: Republican
     url: https://jasonsmith.house.gov
     rss_url: http://jasonsmith.house.gov/rss.xml
+    office: 2269 Rayburn House Office Building
+    address: 2269 Rayburn House Office Building Washington DC 20515-2508
+    phone: 202-225-4404
 - id:
     bioguide: B001288
     lis: S370
@@ -17804,6 +18059,9 @@
     district: 5
     party: Democrat
     url: https://katherineclark.house.gov
+    office: 2368 Rayburn House Office Building
+    address: 2368 Rayburn House Office Building Washington DC 20515-2105
+    phone: 202-225-2836
 - id:
     bioguide: N000188
     thomas: '02202'
@@ -17911,6 +18169,9 @@
     district: 1
     party: Democrat
     url: https://norcross.house.gov
+    office: 2372 Rayburn House Office Building
+    address: 2372 Rayburn House Office Building Washington DC 20515-3001
+    phone: 202-225-6501
 - id:
     bioguide: A000370
     thomas: '02201'
@@ -18018,6 +18279,9 @@
     district: 12
     party: Democrat
     url: https://adams.house.gov
+    office: 2436 Rayburn House Office Building
+    address: 2436 Rayburn House Office Building Washington DC 20515-3312
+    phone: 202-225-1510
 - id:
     bioguide: P000609
     fec:
@@ -18125,6 +18389,9 @@
     district: 6
     party: Republican
     url: https://palmer.house.gov
+    office: 170 Cannon House Office Building
+    address: 170 Cannon House Office Building Washington DC 20515-0106
+    phone: 202-225-4921
 - id:
     bioguide: H001072
     fec:
@@ -18219,6 +18486,9 @@
     district: 2
     party: Republican
     url: https://hill.house.gov
+    office: 1111 Longworth House Office Building
+    address: 1111 Longworth House Office Building Washington DC 20515-0402
+    phone: 202-225-2506
 - id:
     bioguide: W000821
     fec:
@@ -18310,6 +18580,9 @@
     district: 4
     party: Republican
     url: https://westerman.house.gov
+    office: 202 Cannon House Office Building
+    address: 202 Cannon House Office Building Washington DC 20515-0404
+    phone: 202-225-3772
 - id:
     bioguide: G000574
     lis: S432
@@ -18491,6 +18764,9 @@
     district: 10
     party: Democrat
     url: https://desaulnier.house.gov
+    office: 2134 Rayburn House Office Building
+    address: 2134 Rayburn House Office Building Washington DC 20515-0510
+    phone: 202-225-2095
 - id:
     bioguide: A000371
     fec:
@@ -18597,6 +18873,9 @@
     district: 33
     party: Democrat
     url: https://aguilar.house.gov
+    office: 108 Cannon House Office Building
+    address: 108 Cannon House Office Building Washington DC 20515-0533
+    phone: 202-225-3201
 - id:
     bioguide: L000582
     fec:
@@ -18695,6 +18974,9 @@
     district: 36
     party: Democrat
     url: https://lieu.house.gov
+    office: 2302 Rayburn House Office Building
+    address: 2302 Rayburn House Office Building Washington DC 20515-0536
+    phone: 202-225-3976
 - id:
     bioguide: T000474
     fec:
@@ -18790,6 +19072,9 @@
     district: 35
     party: Democrat
     url: https://torres.house.gov
+    office: 2428 Rayburn House Office Building
+    address: 2428 Rayburn House Office Building Washington DC 20515-0535
+    phone: 202-225-6161
 - id:
     bioguide: A000372
     fec:
@@ -18884,6 +19169,9 @@
     district: 12
     party: Republican
     url: https://allen.house.gov
+    office: 462 Cannon House Office Building
+    address: 462 Cannon House Office Building Washington DC 20515-1012
+    phone: 202-225-2823
 - id:
     bioguide: B001295
     fec:
@@ -18977,6 +19265,9 @@
     district: 12
     party: Republican
     url: https://bost.house.gov
+    office: 166 Cannon House Office Building
+    address: 166 Cannon House Office Building Washington DC 20515-1312
+    phone: 202-225-5661
 - id:
     bioguide: M001194
     fec:
@@ -19071,6 +19362,9 @@
     district: 2
     party: Republican
     url: https://moolenaar.house.gov
+    office: 246 Cannon House Office Building
+    address: 246 Cannon House Office Building Washington DC 20515-2202
+    phone: 202-225-3561
 - id:
     bioguide: D000624
     fec:
@@ -19165,6 +19459,9 @@
     district: 6
     party: Democrat
     url: https://debbiedingell.house.gov
+    office: 102 Cannon House Office Building
+    address: 102 Cannon House Office Building Washington DC 20515-2206
+    phone: 202-225-4071
 - id:
     bioguide: E000294
     fec:
@@ -19267,6 +19564,9 @@
     district: 6
     party: Republican
     url: https://emmer.house.gov
+    office: 326 Cannon House Office Building
+    address: 326 Cannon House Office Building Washington DC 20515-2306
+    phone: 202-225-2331
 - id:
     bioguide: R000603
     fec:
@@ -19360,6 +19660,9 @@
     district: 7
     party: Republican
     url: https://rouzer.house.gov
+    office: 2333 Rayburn House Office Building
+    address: 2333 Rayburn House Office Building Washington DC 20515-3307
+    phone: 202-225-2731
 - id:
     bioguide: B001296
     fec:
@@ -19454,6 +19757,9 @@
     district: 2
     party: Democrat
     url: https://boyle.house.gov
+    office: 1502 Longworth House Office Building
+    address: 1502 Longworth House Office Building Washington DC 20515-3802
+    phone: 202-225-6111
 - id:
     bioguide: B001291
     fec:
@@ -19547,6 +19853,9 @@
     district: 36
     party: Republican
     url: https://babin.house.gov
+    office: 2236 Rayburn House Office Building
+    address: 2236 Rayburn House Office Building Washington DC 20515-4336
+    phone: 202-225-1555
 - id:
     bioguide: B001292
     fec:
@@ -19642,6 +19951,9 @@
     district: 8
     party: Democrat
     url: https://beyer.house.gov
+    office: 1226 Longworth House Office Building
+    address: 1226 Longworth House Office Building Washington DC 20515-4608
+    phone: 202-225-4376
 - id:
     bioguide: G000576
     fec:
@@ -19735,6 +20047,9 @@
     district: 6
     party: Republican
     url: https://grothman.house.gov
+    office: 1211 Longworth House Office Building
+    address: 1211 Longworth House Office Building Washington DC 20515-4906
+    phone: 202-225-2476
 - id:
     bioguide: R000600
     fec:
@@ -19829,6 +20144,9 @@
     district: 0
     party: Republican
     url: https://radewagen.house.gov
+    office: 2001 Rayburn House Office Building
+    address: 2001 Rayburn House Office Building Washington DC 20515-5200
+    phone: 202-225-8577
 - id:
     bioguide: R000605
     thomas: '02288'
@@ -19978,6 +20296,9 @@
     district: 1
     party: Republican
     url: https://trentkelly.house.gov
+    office: 2268 Rayburn House Office Building
+    address: 2268 Rayburn House Office Building Washington DC 20515-2401
+    phone: 202-225-4306
 - id:
     bioguide: L000585
     thomas: '02295'
@@ -20071,6 +20392,9 @@
     district: 16
     party: Republican
     url: https://lahood.house.gov
+    office: 503 Cannon House Office Building
+    address: 503 Cannon House Office Building Washington DC 20515-1316
+    phone: 202-225-6201
 - id:
     bioguide: D000626
     thomas: '02296'
@@ -20161,6 +20485,9 @@
     district: 8
     party: Republican
     url: https://davidson.house.gov
+    office: 2113 Rayburn House Office Building
+    address: 2113 Rayburn House Office Building Washington DC 20515-3508
+    phone: 202-225-6205
 - id:
     bioguide: C001108
     govtrack: 412676
@@ -20259,6 +20586,9 @@
     party: Republican
     url: https://comer.house.gov
     rss_url: https://comer.house.gov/rss.xml
+    office: 2410 Rayburn House Office Building
+    address: 2410 Rayburn House Office Building Washington DC 20515-1701
+    phone: 202-225-3115
 - id:
     bioguide: K000393
     fec:
@@ -20517,6 +20847,9 @@
     party: Democrat
     url: https://schneider.house.gov
     rss_url: http://schneider.house.gov/rss.xml
+    office: 168 Cannon House Office Building
+    address: 168 Cannon House Office Building Washington DC 20515-1310
+    phone: 202-225-4835
 - id:
     bioguide: K000389
     govtrack: 412684
@@ -20597,6 +20930,9 @@
     district: 17
     party: Democrat
     url: https://khanna.house.gov
+    office: 306 Cannon House Office Building
+    address: 306 Cannon House Office Building Washington DC 20515-0517
+    phone: 202-225-2631
 - id:
     bioguide: P000613
     govtrack: 412685
@@ -20677,6 +21013,9 @@
     district: 19
     party: Democrat
     url: https://panetta.house.gov
+    office: 200 Cannon House Office Building
+    address: 200 Cannon House Office Building Washington DC 20515-0519
+    phone: 202-225-2861
 - id:
     bioguide: C001112
     govtrack: 412686
@@ -20758,6 +21097,9 @@
     district: 24
     party: Democrat
     url: https://carbajal.house.gov
+    office: 2331 Rayburn House Office Building
+    address: 2331 Rayburn House Office Building Washington DC 20515-0524
+    phone: 202-225-3601
 - id:
     bioguide: B001300
     govtrack: 412687
@@ -20839,6 +21181,9 @@
     district: 44
     party: Democrat
     url: https://barragan.house.gov
+    office: 2112 Rayburn House Office Building
+    address: 2112 Rayburn House Office Building Washington DC 20515-0544
+    phone: 202-225-8220
 - id:
     bioguide: C001110
     govtrack: 412688
@@ -20920,6 +21265,9 @@
     district: 46
     party: Democrat
     url: https://correa.house.gov
+    office: 2082 Rayburn House Office Building
+    address: 2082 Rayburn House Office Building Washington DC 20515-0546
+    phone: 202-225-2965
 - id:
     bioguide: B001303
     lis: S430
@@ -21078,6 +21426,9 @@
     district: 5
     party: Republican
     url: https://rutherford.house.gov
+    office: 1711 Longworth House Office Building
+    address: 1711 Longworth House Office Building Washington DC 20515-0905
+    phone: 202-225-2501
 - id:
     bioguide: S001200
     govtrack: 412695
@@ -21158,6 +21509,9 @@
     district: 9
     party: Democrat
     url: https://soto.house.gov
+    office: 2080 Rayburn House Office Building
+    address: 2080 Rayburn House Office Building Washington DC 20515-0909
+    phone: 202-225-9889
 - id:
     bioguide: M001199
     govtrack: 412698
@@ -21239,6 +21593,9 @@
     district: 21
     party: Republican
     url: https://mast.house.gov
+    office: 2182 Rayburn House Office Building
+    address: 2182 Rayburn House Office Building Washington DC 20515-0921
+    phone: 202-225-3026
 - id:
     bioguide: B001299
     lis: S429
@@ -21396,6 +21753,9 @@
     district: 3
     party: Republican
     url: https://clayhiggins.house.gov
+    office: 572 Cannon House Office Building
+    address: 572 Cannon House Office Building Washington DC 20515-1803
+    phone: 202-225-2031
 - id:
     bioguide: J000299
     govtrack: 412706
@@ -21489,6 +21849,9 @@
     district: 4
     party: Republican
     url: https://mikejohnson.house.gov
+    office: 521 Cannon House Office Building
+    address: 521 Cannon House Office Building Washington DC 20515-1804
+    phone: 202-225-2777
 - id:
     bioguide: R000606
     govtrack: 412708
@@ -21569,6 +21932,9 @@
     district: 8
     party: Democrat
     url: https://raskin.house.gov
+    office: 2242 Rayburn House Office Building
+    address: 2242 Rayburn House Office Building Washington DC 20515-2008
+    phone: 202-225-5341
 - id:
     bioguide: B001301
     govtrack: 412709
@@ -21649,6 +22015,9 @@
     district: 1
     party: Republican
     url: https://bergman.house.gov
+    office: 566 Cannon House Office Building
+    address: 566 Cannon House Office Building Washington DC 20515-2201
+    phone: 202-225-4735
 - id:
     bioguide: B001305
     lis: S417
@@ -21796,6 +22165,9 @@
     district: 5
     party: Democrat
     url: https://gottheimer.house.gov
+    office: 106 Cannon House Office Building
+    address: 106 Cannon House Office Building Washington DC 20515-3005
+    phone: 202-225-4465
 - id:
     bioguide: R000608
     lis: S402
@@ -21935,6 +22307,9 @@
     district: 11
     party: Republican
     url: https://smucker.house.gov
+    office: 302 Cannon House Office Building
+    address: 302 Cannon House Office Building Washington DC 20515-3811
+    phone: 202-225-2411
 - id:
     bioguide: K000392
     govtrack: 412724
@@ -22015,6 +22390,9 @@
     district: 8
     party: Republican
     url: https://kustoff.house.gov
+    office: 560 Cannon House Office Building
+    address: 560 Cannon House Office Building Washington DC 20515-4208
+    phone: 202-225-4714
 - id:
     bioguide: G000581
     govtrack: 412725
@@ -22095,6 +22473,9 @@
     district: 34
     party: Democrat
     url: https://gonzalez.house.gov
+    office: 1501 Longworth House Office Building
+    address: 1501 Longworth House Office Building Washington DC 20515-4334
+    phone: 202-225-2531
 - id:
     bioguide: J000298
     govtrack: 412730
@@ -22175,6 +22556,9 @@
     district: 7
     party: Democrat
     url: https://jayapal.house.gov
+    office: 2346 Rayburn House Office Building
+    address: 2346 Rayburn House Office Building Washington DC 20515-4707
+    phone: 202-225-3106
 - id:
     bioguide: E000298
     fec:
@@ -22257,6 +22641,9 @@
     district: 4
     party: Republican
     url: https://estes.house.gov
+    office: 2211 Rayburn House Office Building
+    address: 2211 Rayburn House Office Building Washington DC 20515-1604
+    phone: 202-225-6216
 - id:
     bioguide: C001114
     lis: S431
@@ -22413,6 +22800,9 @@
     district: 27
     party: Republican
     url: https://cloud.house.gov
+    office: 569 Cannon House Office Building
+    address: 569 Cannon House Office Building Washington DC 20515-4327
+    phone: 202-225-7742
 - id:
     bioguide: B001306
     fec:
@@ -22491,6 +22881,9 @@
     district: 12
     party: Republican
     url: https://balderson.house.gov
+    office: 2137 Rayburn House Office Building
+    address: 2137 Rayburn House Office Building Washington DC 20515-3512
+    phone: 202-225-5355
 - id:
     bioguide: H001082
     lis: S442
@@ -22669,6 +23062,9 @@
     district: 25
     party: Democrat
     url: https://morelle.house.gov
+    office: 522 Cannon House Office Building
+    address: 522 Cannon House Office Building Washington DC 20515-3225
+    phone: 202-225-3615
 - id:
     bioguide: S001205
     fec:
@@ -22748,6 +23144,9 @@
     district: 5
     party: Democrat
     url: https://scanlon.house.gov
+    office: 1214 Longworth House Office Building
+    address: 1214 Longworth House Office Building Washington DC 20515-3805
+    phone: 202-225-2011
 - id:
     bioguide: C001055
     fec:
@@ -22832,6 +23231,9 @@
     district: 1
     party: Democrat
     url: https://case.house.gov
+    office: 2210 Rayburn House Office Building
+    address: 2210 Rayburn House Office Building Washington DC 20515-1101
+    phone: 202-225-2726
 - id:
     govtrack: 412559
     bioguide: H001066
@@ -22921,6 +23323,9 @@
     party: Democrat
     url: https://horsford.house.gov
     rss_url: http://horsford.house.gov/rss.xml
+    office: 406 Cannon House Office Building
+    address: 406 Cannon House Office Building Washington DC 20515-2804
+    phone: 202-225-9894
 - id:
     bioguide: S001211
     fec:
@@ -22989,6 +23394,9 @@
     district: 4
     party: Democrat
     url: https://stanton.house.gov
+    office: 207 Cannon House Office Building
+    address: 207 Cannon House Office Building Washington DC 20515-0304
+    phone: 202-225-9888
 - id:
     bioguide: H001090
     fec:
@@ -23057,6 +23465,9 @@
     district: 9
     party: Democrat
     url: https://harder.house.gov
+    office: 506 Cannon House Office Building
+    address: 506 Cannon House Office Building Washington DC 20515-0509
+    phone: 202-225-4540
 - id:
     bioguide: L000593
     fec:
@@ -23125,6 +23536,9 @@
     district: 49
     party: Democrat
     url: https://levin.house.gov
+    office: 2184 Rayburn House Office Building
+    address: 2184 Rayburn House Office Building Washington DC 20515-0549
+    phone: 202-225-3906
 - id:
     bioguide: N000191
     fec:
@@ -23202,6 +23616,9 @@
     district: 2
     party: Democrat
     url: https://neguse.house.gov
+    office: 2400 Rayburn House Office Building
+    address: 2400 Rayburn House Office Building Washington DC 20515-0602
+    phone: 202-225-2161
 - id:
     bioguide: C001121
     fec:
@@ -23270,6 +23687,9 @@
     district: 6
     party: Democrat
     url: https://crow.house.gov
+    office: 1203 Longworth House Office Building
+    address: 1203 Longworth House Office Building Washington DC 20515-0606
+    phone: 202-225-7882
 - id:
     bioguide: H001081
     fec:
@@ -23338,6 +23758,9 @@
     district: 5
     party: Democrat
     url: https://hayes.house.gov
+    office: 2049 Rayburn House Office Building
+    address: 2049 Rayburn House Office Building Washington DC 20515-0705
+    phone: 202-225-4476
 - id:
     bioguide: S001214
     fec:
@@ -23407,6 +23830,9 @@
     district: 17
     party: Republican
     url: https://steube.house.gov
+    office: 2457 Rayburn House Office Building
+    address: 2457 Rayburn House Office Building Washington DC 20515-0917
+    phone: 202-225-5792
 - id:
     bioguide: M001208
     fec:
@@ -23475,6 +23901,9 @@
     district: 6
     party: Democrat
     url: https://mcbath.house.gov
+    office: 2246 Rayburn House Office Building
+    address: 2246 Rayburn House Office Building Washington DC 20515-1006
+    phone: 202-225-4501
 - id:
     bioguide: F000469
     fec:
@@ -23543,6 +23972,9 @@
     district: 1
     party: Republican
     url: https://fulcher.house.gov
+    office: 1514 Longworth House Office Building
+    address: 1514 Longworth House Office Building Washington DC 20515-1201
+    phone: 202-225-6611
 - id:
     bioguide: C001117
     fec:
@@ -23611,6 +24043,9 @@
     district: 6
     party: Democrat
     url: https://casten.house.gov
+    office: 2440 Rayburn House Office Building
+    address: 2440 Rayburn House Office Building Washington DC 20515-1306
+    phone: 202-225-4561
 - id:
     bioguide: U000040
     fec:
@@ -23679,6 +24114,9 @@
     district: 14
     party: Democrat
     url: https://underwood.house.gov
+    office: 2228 Rayburn House Office Building
+    address: 2228 Rayburn House Office Building Washington DC 20515-1314
+    phone: 202-225-2976
 - id:
     bioguide: B001307
     fec:
@@ -23748,6 +24186,9 @@
     district: 4
     party: Republican
     url: https://baird.house.gov
+    office: 2303 Rayburn House Office Building
+    address: 2303 Rayburn House Office Building Washington DC 20515-1404
+    phone: 202-225-5037
 - id:
     bioguide: D000629
     fec:
@@ -23816,6 +24257,9 @@
     district: 3
     party: Democrat
     url: https://davids.house.gov
+    office: 2435 Rayburn House Office Building
+    address: 2435 Rayburn House Office Building Washington DC 20515-1603
+    phone: 202-225-2865
 - id:
     bioguide: T000482
     fec:
@@ -23884,6 +24328,9 @@
     district: 3
     party: Democrat
     url: https://trahan.house.gov
+    office: 2186 Rayburn House Office Building
+    address: 2186 Rayburn House Office Building Washington DC 20515-2103
+    phone: 202-225-3411
 - id:
     bioguide: P000617
     fec:
@@ -23952,6 +24399,9 @@
     district: 7
     party: Democrat
     url: https://pressley.house.gov
+    office: 402 Cannon House Office Building
+    address: 402 Cannon House Office Building Washington DC 20515-2107
+    phone: 202-225-5111
 - id:
     bioguide: S001208
     lis: S436
@@ -24085,6 +24535,9 @@
     district: 12
     party: Democrat
     url: https://tlaib.house.gov
+    office: 2438 Rayburn House Office Building
+    address: 2438 Rayburn House Office Building Washington DC 20515-2212
+    phone: 202-225-5126
 - id:
     bioguide: O000173
     fec:
@@ -24153,6 +24606,9 @@
     district: 5
     party: Democrat
     url: https://omar.house.gov
+    office: 1126 Longworth House Office Building
+    address: 1126 Longworth House Office Building Washington DC 20515-2305
+    phone: 202-225-4755
 - id:
     bioguide: S001212
     fec:
@@ -24221,6 +24677,9 @@
     district: 8
     party: Republican
     url: https://stauber.house.gov
+    office: 145 Cannon House Office Building
+    address: 145 Cannon House Office Building Washington DC 20515-2308
+    phone: 202-225-6211
 - id:
     bioguide: G000591
     fec:
@@ -24289,6 +24748,9 @@
     district: 3
     party: Republican
     url: https://guest.house.gov
+    office: 450 Cannon House Office Building
+    address: 450 Cannon House Office Building Washington DC 20515-2403
+    phone: 202-225-5031
 - id:
     bioguide: P000614
     fec:
@@ -24503,6 +24965,9 @@
     district: 3
     party: Democrat
     url: https://susielee.house.gov
+    office: 2265 Rayburn House Office Building
+    address: 2265 Rayburn House Office Building Washington DC 20515-2803
+    phone: 202-225-3252
 - id:
     bioguide: O000172
     fec:
@@ -24571,6 +25036,9 @@
     district: 14
     party: Democrat
     url: https://ocasio-cortez.house.gov
+    office: 250 Cannon House Office Building
+    address: 250 Cannon House Office Building Washington DC 20515-3214
+    phone: 202-225-3965
 - id:
     bioguide: D000631
     fec:
@@ -24639,6 +25107,9 @@
     district: 4
     party: Democrat
     url: https://dean.house.gov
+    office: 300 Cannon House Office Building
+    address: 300 Cannon House Office Building Washington DC 20515-3804
+    phone: 202-225-4731
 - id:
     bioguide: H001085
     fec:
@@ -24707,6 +25178,9 @@
     district: 6
     party: Democrat
     url: https://houlahan.house.gov
+    office: 1727 Longworth House Office Building
+    address: 1727 Longworth House Office Building Washington DC 20515-3806
+    phone: 202-225-4315
 - id:
     bioguide: M001204
     fec:
@@ -24775,6 +25249,9 @@
     district: 9
     party: Republican
     url: https://meuser.house.gov
+    office: 350 Cannon House Office Building
+    address: 350 Cannon House Office Building Washington DC 20515-3809
+    phone: 202-225-6511
 - id:
     bioguide: J000302
     fec:
@@ -24843,6 +25320,9 @@
     district: 13
     party: Republican
     url: https://johnjoyce.house.gov
+    office: 2102 Rayburn House Office Building
+    address: 2102 Rayburn House Office Building Washington DC 20515-3813
+    phone: 202-225-2431
 - id:
     bioguide: R000610
     fec:
@@ -24911,6 +25391,9 @@
     district: 14
     party: Republican
     url: https://reschenthaler.house.gov
+    office: 2209 Rayburn House Office Building
+    address: 2209 Rayburn House Office Building Washington DC 20515-3814
+    phone: 202-225-2065
 - id:
     bioguide: T000480
     fec:
@@ -24980,6 +25463,9 @@
     district: 4
     party: Republican
     url: https://timmons.house.gov
+    office: 267 Cannon House Office Building
+    address: 267 Cannon House Office Building Washington DC 20515-4004
+    phone: 202-225-6030
 - id:
     bioguide: B001309
     fec:
@@ -25048,6 +25534,9 @@
     district: 2
     party: Republican
     url: https://burchett.house.gov
+    office: 408 Cannon House Office Building
+    address: 408 Cannon House Office Building Washington DC 20515-4202
+    phone: 202-225-5435
 - id:
     bioguide: G000589
     fec:
@@ -25116,6 +25605,9 @@
     district: 5
     party: Republican
     url: https://gooden.house.gov
+    office: 2431 Rayburn House Office Building
+    address: 2431 Rayburn House Office Building Washington DC 20515-4305
+    phone: 202-225-3484
 - id:
     bioguide: F000468
     fec:
@@ -25184,6 +25676,9 @@
     district: 7
     party: Democrat
     url: https://fletcher.house.gov
+    office: 2004 Rayburn House Office Building
+    address: 2004 Rayburn House Office Building Washington DC 20515-4307
+    phone: 202-225-2571
 - id:
     bioguide: E000299
     fec:
@@ -25252,6 +25747,9 @@
     district: 16
     party: Democrat
     url: https://escobar.house.gov
+    office: 2448 Rayburn House Office Building
+    address: 2448 Rayburn House Office Building Washington DC 20515-4316
+    phone: 202-225-4831
 - id:
     bioguide: G000587
     fec:
@@ -25321,6 +25819,9 @@
     district: 29
     party: Democrat
     url: https://sylviagarcia.house.gov
+    office: 2419 Rayburn House Office Building
+    address: 2419 Rayburn House Office Building Washington DC 20515-4329
+    phone: 202-225-1688
 - id:
     bioguide: C001118
     fec:
@@ -25389,6 +25890,9 @@
     district: 6
     party: Republican
     url: https://cline.house.gov
+    office: 1011 Longworth House Office Building
+    address: 1011 Longworth House Office Building Washington DC 20515-4606
+    phone: 202-225-5431
 - id:
     bioguide: S001216
     fec:
@@ -25457,6 +25961,9 @@
     district: 8
     party: Democrat
     url: https://schrier.house.gov
+    office: 2055 Rayburn House Office Building
+    address: 2055 Rayburn House Office Building Washington DC 20515-4708
+    phone: 202-225-7761
 - id:
     bioguide: M001205
     fec:
@@ -25526,6 +26033,9 @@
     district: 1
     party: Republican
     url: https://miller.house.gov
+    office: 465 Cannon House Office Building
+    address: 465 Cannon House Office Building Washington DC 20515-4801
+    phone: 202-225-3452
 - id:
     bioguide: S001217
     lis: S404
@@ -25721,6 +26231,9 @@
     district: 7
     party: Democrat
     url: https://mfume.house.gov
+    office: 2263 Rayburn House Office Building
+    address: 2263 Rayburn House Office Building Washington DC 20515-2007
+    phone: 202-225-4741
 - id:
     bioguide: K000377
     lis: S406
@@ -25929,6 +26442,9 @@
     party: Republican
     url: https://sessions.house.gov
     rss_url: http://sessions.house.gov/?a=rss.feed
+    office: 2204 Rayburn House Office Building
+    address: 2204 Rayburn House Office Building Washington DC 20515-4317
+    phone: 202-225-6105
 - id:
     bioguide: H000273
     lis: S408
@@ -26129,6 +26645,9 @@
     district: 23
     party: Republican
     url: https://obernolte.house.gov
+    office: 2227 Rayburn House Office Building
+    address: 2227 Rayburn House Office Building Washington DC 20515-0523
+    phone: 202-225-5861
 - id:
     bioguide: J000305
     fec:
@@ -26186,6 +26705,9 @@
     district: 51
     party: Democrat
     url: https://sarajacobs.house.gov
+    office: 2348 Rayburn House Office Building
+    address: 2348 Rayburn House Office Building Washington DC 20515-0551
+    phone: 202-225-2040
 - id:
     bioguide: C001039
     fec:
@@ -26244,6 +26766,9 @@
     district: 3
     party: Republican
     url: https://cammack.house.gov
+    office: 2421 Rayburn House Office Building
+    address: 2421 Rayburn House Office Building Washington DC 20515-0903
+    phone: 202-225-5744
 - id:
     bioguide: F000472
     fec:
@@ -26302,6 +26827,9 @@
     district: 18
     party: Republican
     url: https://franklin.house.gov
+    office: 2301 Rayburn House Office Building
+    address: 2301 Rayburn House Office Building Washington DC 20515-0918
+    phone: 202-225-1252
 - id:
     bioguide: G000593
     fec:
@@ -26360,6 +26888,9 @@
     district: 28
     party: Republican
     url: https://gimenez.house.gov
+    office: 468 Cannon House Office Building
+    address: 468 Cannon House Office Building Washington DC 20515-0001
+    phone: 202-225-2778
 - id:
     bioguide: S000168
     fec:
@@ -26418,6 +26949,9 @@
     district: 27
     party: Republican
     url: https://salazar.house.gov
+    office: 2162 Rayburn House Office Building
+    address: 2162 Rayburn House Office Building Washington DC 20515-0927
+    phone: 202-225-3931
 - id:
     bioguide: W000788
     fec:
@@ -26476,6 +27010,9 @@
     district: 5
     party: Democrat
     url: https://nikemawilliams.house.gov
+    office: 1406 Longworth House Office Building
+    address: 1406 Longworth House Office Building Washington DC 20515-1005
+    phone: 202-225-3801
 - id:
     bioguide: C001116
     fec:
@@ -26534,6 +27071,9 @@
     district: 9
     party: Republican
     url: https://clyde.house.gov
+    office: 445 Cannon House Office Building
+    address: 445 Cannon House Office Building Washington DC 20515-1009
+    phone: 202-225-9893
 - id:
     bioguide: M001211
     fec:
@@ -26592,6 +27132,9 @@
     district: 15
     party: Republican
     url: https://marymiller.house.gov
+    office: 352 Cannon House Office Building
+    address: 352 Cannon House Office Building Washington DC 20515-1315
+    phone: 202-225-5271
 - id:
     bioguide: M001214
     fec:
@@ -26650,6 +27193,9 @@
     district: 1
     party: Democrat
     url: https://mrvan.house.gov
+    office: 2441 Rayburn House Office Building
+    address: 2441 Rayburn House Office Building Washington DC 20515-1401
+    phone: 202-225-2461
 - id:
     bioguide: M000871
     fec:
@@ -26708,6 +27254,9 @@
     district: 1
     party: Republican
     url: https://mann.house.gov
+    office: 344 Cannon House Office Building
+    address: 344 Cannon House Office Building Washington DC 20515-1601
+    phone: 202-225-2715
 - id:
     bioguide: A000148
     fec:
@@ -26766,6 +27315,9 @@
     district: 4
     party: Democrat
     url: https://auchincloss.house.gov
+    office: 1110 Longworth House Office Building
+    address: 1110 Longworth House Office Building Washington DC 20515-2104
+    phone: 202-225-5931
 - id:
     bioguide: M001136
     fec:
@@ -26829,6 +27381,9 @@
     district: 9
     party: Republican
     url: https://mcclain.house.gov
+    office: 562 Cannon House Office Building
+    address: 562 Cannon House Office Building Washington DC 20515-2209
+    phone: 202-225-2106
 - id:
     bioguide: F000470
     fec:
@@ -26887,6 +27442,9 @@
     district: 7
     party: Republican
     url: https://fischbach.house.gov
+    office: 2229 Rayburn House Office Building
+    address: 2229 Rayburn House Office Building Washington DC 20515-2307
+    phone: 202-225-2165
 - id:
     bioguide: R000305
     fec:
@@ -26945,6 +27503,9 @@
     district: 2
     party: Democrat
     url: https://ross.house.gov
+    office: 2234 Rayburn House Office Building
+    address: 2234 Rayburn House Office Building Washington DC 20515-3302
+    phone: 202-225-3032
 - id:
     bioguide: L000273
     fec:
@@ -27002,6 +27563,9 @@
     district: 3
     party: Democrat
     url: https://fernandez.house.gov
+    office: 104 Cannon House Office Building
+    address: 104 Cannon House Office Building Washington DC 20515-3103
+    phone: 202-225-6190
 - id:
     bioguide: G000597
     fec:
@@ -27060,6 +27624,9 @@
     district: 2
     party: Republican
     url: https://garbarino.house.gov
+    office: 2344 Rayburn House Office Building
+    address: 2344 Rayburn House Office Building Washington DC 20515-3202
+    phone: 202-225-7896
 - id:
     bioguide: M000317
     fec:
@@ -27117,6 +27684,9 @@
     district: 11
     party: Republican
     url: https://malliotakis.house.gov
+    office: 1124 Longworth House Office Building
+    address: 1124 Longworth House Office Building Washington DC 20515-3211
+    phone: 202-225-3371
 - id:
     bioguide: T000486
     fec:
@@ -27175,6 +27745,9 @@
     district: 15
     party: Democrat
     url: https://ritchietorres.house.gov
+    office: 2334 Rayburn House Office Building
+    address: 2334 Rayburn House Office Building Washington DC 20515-3215
+    phone: 202-225-4361
 - id:
     bioguide: B000740
     fec:
@@ -27233,6 +27806,9 @@
     district: 5
     party: Republican
     url: https://bice.house.gov
+    office: 2402 Rayburn House Office Building
+    address: 2402 Rayburn House Office Building Washington DC 20515-3605
+    phone: 202-225-2132
 - id:
     bioguide: B000668
     fec:
@@ -27292,6 +27868,9 @@
     district: 2
     party: Republican
     url: https://bentz.house.gov
+    office: 304 Cannon House Office Building
+    address: 304 Cannon House Office Building Washington DC 20515-3702
+    phone: 202-225-6730
 - id:
     bioguide: H001086
     fec:
@@ -27349,6 +27928,9 @@
     district: 1
     party: Republican
     url: https://harshbarger.house.gov
+    office: 167 Cannon House Office Building
+    address: 167 Cannon House Office Building Washington DC 20515-4201
+    phone: 202-225-6356
 - id:
     bioguide: F000246
     fec:
@@ -27406,6 +27988,9 @@
     district: 4
     party: Republican
     url: https://fallon.house.gov
+    office: 2416 Rayburn House Office Building
+    address: 2416 Rayburn House Office Building Washington DC 20515-4304
+    phone: 202-225-6673
 - id:
     bioguide: P000048
     fec:
@@ -27465,6 +28050,9 @@
     district: 11
     party: Republican
     url: https://pfluger.house.gov
+    office: 2202 Rayburn House Office Building
+    address: 2202 Rayburn House Office Building Washington DC 20515-4311
+    phone: 202-225-3605
 - id:
     bioguide: J000304
     fec:
@@ -27523,6 +28111,9 @@
     district: 13
     party: Republican
     url: https://jackson.house.gov
+    office: 2021 Rayburn House Office Building
+    address: 2021 Rayburn House Office Building Washington DC 20515-4313
+    phone: 202-225-3706
 - id:
     bioguide: V000134
     fec:
@@ -27581,6 +28172,9 @@
     district: 24
     party: Republican
     url: https://vanduyne.house.gov
+    office: 1714 Longworth House Office Building
+    address: 1714 Longworth House Office Building Washington DC 20515-4324
+    phone: 202-225-6605
 - id:
     bioguide: M001213
     fec:
@@ -27637,6 +28231,9 @@
     district: 2
     party: Republican
     url: https://blakemoore.house.gov
+    office: 1131 Longworth House Office Building
+    address: 1131 Longworth House Office Building Washington DC 20515-4402
+    phone: 202-225-0453
 - id:
     bioguide: S001159
     fec:
@@ -27694,6 +28291,9 @@
     district: 10
     party: Democrat
     url: https://strickland.house.gov
+    office: 1201 Longworth House Office Building
+    address: 1201 Longworth House Office Building Washington DC 20515-4710
+    phone: 202-225-9740
 - id:
     bioguide: F000471
     fec:
@@ -27751,6 +28351,9 @@
     district: 5
     party: Republican
     url: https://fitzgerald.house.gov
+    office: 2444 Rayburn House Office Building
+    address: 2444 Rayburn House Office Building Washington DC 20515-4905
+    phone: 202-225-5101
 - id:
     bioguide: P000145
     lis: S413
@@ -27970,6 +28573,9 @@
     district: 24
     party: Republican
     url: https://tenney.house.gov
+    office: 2256 Rayburn House Office Building
+    address: 2256 Rayburn House Office Building Washington DC 20515-3224
+    phone: 202-225-3665
 - id:
     bioguide: L000595
     fec:
@@ -28085,6 +28691,9 @@
     district: 2
     party: Democrat
     url: https://troycarter.house.gov
+    office: 442 Cannon House Office Building
+    address: 442 Cannon House Office Building Washington DC 20515-1802
+    phone: 202-225-6636
 - id:
     bioguide: S001218
     fec:
@@ -28143,6 +28752,9 @@
     district: 1
     party: Democrat
     url: https://stansbury.house.gov
+    office: 452 Cannon House Office Building
+    address: 452 Cannon House Office Building Washington DC 20515-3101
+    phone: 202-225-6316
 - id:
     bioguide: E000071
     fec:
@@ -28199,6 +28811,9 @@
     district: 6
     party: Republican
     url: https://ellzey.house.gov
+    office: 2262 Rayburn House Office Building
+    address: 2262 Rayburn House Office Building Washington DC 20515-4306
+    phone: 202-225-2002
 - id:
     bioguide: B001313
     fec:
@@ -28257,6 +28872,9 @@
     district: 11
     party: Democrat
     url: https://shontelbrown.house.gov
+    office: 466 Cannon House Office Building
+    address: 466 Cannon House Office Building Washington DC 20515-3511
+    phone: 202-225-7032
 - id:
     bioguide: F000474
     fec:
@@ -28312,6 +28930,9 @@
     district: 1
     party: Republican
     url: https://flood.house.gov
+    office: 343 Cannon House Office Building
+    address: 343 Cannon House Office Building Washington DC 20515-2701
+    phone: 202-225-4806
 - id:
     bioguide: R000579
     fec:
@@ -28368,6 +28989,9 @@
     district: 18
     party: Democrat
     url: https://patryan.house.gov
+    office: 1724 Longworth House Office Building
+    address: 1724 Longworth House Office Building Washington DC 20515-3218
+    phone: 202-225-5614
 - id:
     bioguide: Y000067
     fec:
@@ -28426,6 +29050,9 @@
     district: 2
     party: Republican
     url: https://yakym.house.gov
+    office: 349 Cannon House Office Building
+    address: 349 Cannon House Office Building Washington DC 20515-1402
+    phone: 202-225-3915
 - id:
     bioguide: B001319
     lis: S416
@@ -28573,6 +29200,9 @@
     district: 5
     party: Republican
     url: https://strong.house.gov
+    office: 449 Cannon House Office Building
+    address: 449 Cannon House Office Building Washington DC 20515-0105
+    phone: 202-225-4801
 - id:
     bioguide: C001132
     fec:
@@ -28620,6 +29250,9 @@
     district: 2
     party: Republican
     url: https://crane.house.gov
+    office: 307 Cannon House Office Building
+    address: 307 Cannon House Office Building Washington DC 20515-0302
+    phone: 202-225-3361
 - id:
     bioguide: M001225
     fec:
@@ -28666,6 +29299,9 @@
     district: 15
     party: Democrat
     url: https://kevinmullin.house.gov
+    office: 2432 Rayburn House Office Building
+    address: 2432 Rayburn House Office Building Washington DC 20515-0515
+    phone: 202-225-3531
 - id:
     bioguide: K000400
     fec:
@@ -28713,6 +29349,9 @@
     district: 37
     party: Democrat
     url: https://kamlager-dove.house.gov
+    office: 144 Cannon House Office Building
+    address: 144 Cannon House Office Building Washington DC 20515-0537
+    phone: 202-225-7084
 - id:
     bioguide: G000598
     fec:
@@ -28760,6 +29399,9 @@
     district: 42
     party: Democrat
     url: https://robertgarcia.house.gov
+    office: 109 Cannon House Office Building
+    address: 109 Cannon House Office Building Washington DC 20515-0542
+    phone: 202-225-7924
 - id:
     bioguide: P000620
     fec:
@@ -28807,6 +29449,9 @@
     district: 7
     party: Democrat
     url: https://pettersen.house.gov
+    office: 348 Cannon House Office Building
+    address: 348 Cannon House Office Building Washington DC 20515-0607
+    phone: 202-225-2645
 - id:
     bioguide: B001314
     fec:
@@ -28854,6 +29499,9 @@
     district: 4
     party: Republican
     url: https://bean.house.gov
+    office: 1710 Longworth House Office Building
+    address: 1710 Longworth House Office Building Washington DC 20515-0904
+    phone: 202-225-0123
 - id:
     bioguide: F000476
     fec:
@@ -28902,6 +29550,9 @@
     district: 10
     party: Democrat
     url: https://frost.house.gov
+    office: 1135 Longworth House Office Building
+    address: 1135 Longworth House Office Building Washington DC 20515-0910
+    phone: 202-225-2176
 - id:
     bioguide: L000596
     fec:
@@ -28950,6 +29601,9 @@
     district: 13
     party: Republican
     url: https://luna.house.gov
+    office: 226 Cannon House Office Building
+    address: 226 Cannon House Office Building Washington DC 20515-0913
+    phone: 202-225-5961
 - id:
     bioguide: L000597
     fec:
@@ -28998,6 +29652,9 @@
     district: 15
     party: Republican
     url: https://laurellee.house.gov
+    office: 2052 Rayburn House Office Building
+    address: 2052 Rayburn House Office Building Washington DC 20515-0915
+    phone: 202-225-5626
 - id:
     bioguide: M001217
     fec:
@@ -29045,6 +29702,9 @@
     district: 25
     party: Democrat
     url: https://moskowitz.house.gov
+    office: 242 Cannon House Office Building
+    address: 242 Cannon House Office Building Washington DC 20515-0925
+    phone: 202-225-3001
 - id:
     bioguide: M001218
     fec:
@@ -29093,6 +29753,9 @@
     district: 7
     party: Republican
     url: https://mccormick.house.gov
+    office: 1728 Longworth House Office Building
+    address: 1728 Longworth House Office Building Washington DC 20515-1007
+    phone: 202-225-4272
 - id:
     bioguide: T000487
     fec:
@@ -29140,6 +29803,9 @@
     district: 2
     party: Democrat
     url: https://tokuda.house.gov
+    office: 2233 Rayburn House Office Building
+    address: 2233 Rayburn House Office Building Washington DC 20515-1102
+    phone: 202-225-4906
 - id:
     bioguide: J000309
     fec:
@@ -29187,6 +29853,9 @@
     district: 1
     party: Democrat
     url: https://jonathanjackson.house.gov
+    office: 2411 Rayburn House Office Building
+    address: 2411 Rayburn House Office Building Washington DC 20515-1301
+    phone: 202-225-4372
 - id:
     bioguide: R000617
     fec:
@@ -29235,6 +29904,9 @@
     district: 3
     party: Democrat
     url: https://ramirez.house.gov
+    office: 2059 Rayburn House Office Building
+    address: 2059 Rayburn House Office Building Washington DC 20515-1303
+    phone: 202-225-5701
 - id:
     bioguide: B001315
     fec:
@@ -29283,6 +29955,9 @@
     district: 13
     party: Democrat
     url: https://budzinski.house.gov
+    office: 1717 Longworth House Office Building
+    address: 1717 Longworth House Office Building Washington DC 20515-1313
+    phone: 202-225-2371
 - id:
     bioguide: S001225
     fec:
@@ -29330,6 +30005,9 @@
     district: 17
     party: Democrat
     url: https://sorensen.house.gov
+    office: 1314 Longworth House Office Building
+    address: 1314 Longworth House Office Building Washington DC 20515-1317
+    phone: 202-225-5905
 - id:
     bioguide: H001093
     fec:
@@ -29378,6 +30056,9 @@
     district: 9
     party: Republican
     url: https://houchin.house.gov
+    office: 342 Cannon House Office Building
+    address: 342 Cannon House Office Building Washington DC 20515-1409
+    phone: 202-225-5315
 - id:
     bioguide: M001220
     fec:
@@ -29424,6 +30105,9 @@
     district: 3
     party: Democrat
     url: https://mcgarvey.house.gov
+    office: 1527 Longworth House Office Building
+    address: 1527 Longworth House Office Building Washington DC 20515-1703
+    phone: 202-225-5401
 - id:
     bioguide: I000058
     fec:
@@ -29473,6 +30157,9 @@
     district: 4
     party: Democrat
     url: https://ivey.house.gov
+    office: 504 Cannon House Office Building
+    address: 504 Cannon House Office Building Washington DC 20515-2004
+    phone: 202-225-8699
 - id:
     bioguide: S001221
     fec:
@@ -29521,6 +30208,9 @@
     district: 3
     party: Democrat
     url: https://scholten.house.gov
+    office: 1526 Longworth House Office Building
+    address: 1526 Longworth House Office Building Washington DC 20515-2203
+    phone: 202-225-3831
 - id:
     bioguide: A000379
     fec:
@@ -29568,6 +30258,9 @@
     district: 4
     party: Republican
     url: https://alford.house.gov
+    office: 2347 Rayburn House Office Building
+    address: 2347 Rayburn House Office Building Washington DC 20515-2504
+    phone: 202-225-2876
 - id:
     bioguide: B001316
     fec:
@@ -29615,6 +30308,9 @@
     district: 7
     party: Republican
     url: https://burlison.house.gov
+    office: 2312 Rayburn House Office Building
+    address: 2312 Rayburn House Office Building Washington DC 20515-2507
+    phone: 202-225-6536
 - id:
     bioguide: E000235
     fec:
@@ -29662,6 +30358,9 @@
     district: 4
     party: Republican
     url: https://ezell.house.gov
+    office: 443 Cannon House Office Building
+    address: 443 Cannon House Office Building Washington DC 20515-2404
+    phone: 202-225-5772
 - id:
     bioguide: D000230
     fec:
@@ -29709,6 +30408,9 @@
     district: 1
     party: Democrat
     url: https://dondavis.house.gov
+    office: 1123 Longworth House Office Building
+    address: 1123 Longworth House Office Building Washington DC 20515-3301
+    phone: 202-225-3101
 - id:
     bioguide: F000477
     fec:
@@ -29756,6 +30458,9 @@
     district: 4
     party: Democrat
     url: https://foushee.house.gov
+    office: 2452 Rayburn House Office Building
+    address: 2452 Rayburn House Office Building Washington DC 20515-3304
+    phone: 202-225-1784
 - id:
     bioguide: M001226
     fec:
@@ -29805,6 +30510,9 @@
     district: 8
     party: Democrat
     url: https://menendez.house.gov
+    office: 2353 Rayburn House Office Building
+    address: 2353 Rayburn House Office Building Washington DC 20515-3008
+    phone: 202-225-7919
 - id:
     bioguide: V000136
     fec:
@@ -29852,6 +30560,9 @@
     district: 2
     party: Democrat
     url: https://vasquez.house.gov
+    office: 322 Cannon House Office Building
+    address: 322 Cannon House Office Building Washington DC 20515-3102
+    phone: 202-225-2365
 - id:
     bioguide: L000598
     fec:
@@ -29899,6 +30610,9 @@
     district: 1
     party: Republican
     url: https://lalota.house.gov
+    office: 2454 Rayburn House Office Building
+    address: 2454 Rayburn House Office Building Washington DC 20515-3201
+    phone: 202-225-3826
 - id:
     bioguide: L000600
     fec:
@@ -29947,6 +30661,9 @@
     district: 23
     party: Republican
     url: https://langworthy.house.gov
+    office: 2427 Rayburn House Office Building
+    address: 2427 Rayburn House Office Building Washington DC 20515-3223
+    phone: 202-225-3161
 - id:
     bioguide: L000601
     fec:
@@ -29995,6 +30712,9 @@
     district: 1
     party: Democrat
     url: https://landsman.house.gov
+    office: 2244 Rayburn House Office Building
+    address: 2244 Rayburn House Office Building Washington DC 20515-3501
+    phone: 202-225-2216
 - id:
     bioguide: S001223
     fec:
@@ -30042,6 +30762,9 @@
     district: 13
     party: Democrat
     url: https://sykes.house.gov
+    office: 1227 Longworth House Office Building
+    address: 1227 Longworth House Office Building Washington DC 20515-3513
+    phone: 202-225-6265
 - id:
     bioguide: B001317
     fec:
@@ -30089,6 +30812,9 @@
     district: 2
     party: Republican
     url: https://brecheen.house.gov
+    office: 351 Cannon House Office Building
+    address: 351 Cannon House Office Building Washington DC 20515-3602
+    phone: 202-225-2701
 - id:
     bioguide: H001094
     fec:
@@ -30137,6 +30863,9 @@
     district: 4
     party: Democrat
     url: https://hoyle.house.gov
+    office: 1620 Longworth House Office Building
+    address: 1620 Longworth House Office Building Washington DC 20515-3704
+    phone: 202-225-6416
 - id:
     bioguide: S001226
     fec:
@@ -30185,6 +30914,9 @@
     district: 6
     party: Democrat
     url: https://salinas.house.gov
+    office: 403 Cannon House Office Building
+    address: 403 Cannon House Office Building Washington DC 20515-0001
+    phone: 202-225-5643
 - id:
     bioguide: L000602
     fec:
@@ -30233,6 +30965,9 @@
     district: 12
     party: Democrat
     url: https://summerlee.house.gov
+    office: 2437 Rayburn House Office Building
+    address: 2437 Rayburn House Office Building Washington DC 20515-3812
+    phone: 202-225-2135
 - id:
     bioguide: D000530
     fec:
@@ -30281,6 +31016,9 @@
     district: 17
     party: Democrat
     url: https://deluzio.house.gov
+    office: 1511 Longworth House Office Building
+    address: 1511 Longworth House Office Building Washington DC 20515-3817
+    phone: 202-225-2301
 - id:
     bioguide: M001223
     fec:
@@ -30328,6 +31066,9 @@
     district: 2
     party: Democrat
     url: https://magaziner.house.gov
+    office: 252 Cannon House Office Building
+    address: 252 Cannon House Office Building Washington DC 20515-3902
+    phone: 202-225-2735
 - id:
     bioguide: F000478
     fec:
@@ -30376,6 +31117,9 @@
     district: 7
     party: Republican
     url: https://fry.house.gov
+    office: 345 Cannon House Office Building
+    address: 345 Cannon House Office Building Washington DC 20515-4007
+    phone: 202-225-9895
 - id:
     bioguide: M001224
     fec:
@@ -30424,6 +31168,9 @@
     district: 1
     party: Republican
     url: https://moran.house.gov
+    office: 2412 Rayburn House Office Building
+    address: 2412 Rayburn House Office Building Washington DC 20515-4301
+    phone: 202-225-3035
 - id:
     bioguide: S001224
     fec:
@@ -30473,6 +31220,9 @@
     district: 3
     party: Republican
     url: https://keithself.house.gov
+    office: 1030 Longworth House Office Building
+    address: 1030 Longworth House Office Building Washington DC 20515-4303
+    phone: 202-225-4201
 - id:
     bioguide: C001131
     fec:
@@ -30520,6 +31270,9 @@
     district: 37
     party: Democrat
     url: https://casar.house.gov
+    office: 2366 Rayburn House Office Building
+    address: 2366 Rayburn House Office Building Washington DC 20515-0001
+    phone: 202-225-5645
 - id:
     bioguide: B001318
     fec:
@@ -30568,6 +31321,9 @@
     district: 0
     party: Democrat
     url: https://balint.house.gov
+    office: 1114 Longworth House Office Building
+    address: 1114 Longworth House Office Building Washington DC 20515-4500
+    phone: 202-225-4115
 - id:
     bioguide: G000600
     fec:
@@ -30615,6 +31371,9 @@
     district: 3
     party: Democrat
     url: https://gluesenkampperez.house.gov
+    office: 2332 Rayburn House Office Building
+    address: 2332 Rayburn House Office Building Washington DC 20515-4703
+    phone: 202-225-3536
 - id:
     bioguide: H001096
     fec:
@@ -30766,6 +31525,9 @@
     district: 4
     party: Democrat
     url: https://mcclellan.house.gov
+    office: 2433 Rayburn House Office Building
+    address: 2433 Rayburn House Office Building Washington DC 20515-4604
+    phone: 202-225-6365
 - id:
     bioguide: A000380
     fec:
@@ -30813,6 +31575,9 @@
     district: 1
     party: Democrat
     url: https://amo.house.gov
+    office: 1119 Longworth House Office Building
+    address: 1119 Longworth House Office Building Washington DC 20515-3901
+    phone: 202-225-4911
 - id:
     bioguide: M001228
     fec:
@@ -30860,6 +31625,9 @@
     district: 3
     party: Republican
     url: https://maloy.house.gov
+    office: 249 Cannon House Office Building
+    address: 249 Cannon House Office Building Washington DC 20515-4403
+    phone: 202-225-9730
 - id:
     bioguide: S001201
     govtrack: 412717
@@ -30941,6 +31709,9 @@
     district: 3
     party: Democrat
     url: https://suozzi.house.gov
+    office: 203 Cannon House Office Building
+    address: 203 Cannon House Office Building Washington DC 20515-3203
+    phone: 202-225-3335
 - id:
     bioguide: K000402
     govtrack: 456957
@@ -30988,6 +31759,9 @@
     district: 26
     party: Democrat
     url: https://kennedy.house.gov
+    office: 423 Cannon House Office Building
+    address: 423 Cannon House Office Building Washington DC 20515-3226
+    phone: 202-225-3306
 - id:
     bioguide: F000480
     fec:
@@ -31034,6 +31808,9 @@
     district: 20
     party: Republican
     url: https://fong.house.gov
+    office: 243 Cannon House Office Building
+    address: 243 Cannon House Office Building Washington DC 20515-0520
+    phone: 202-225-2915
 - id:
     bioguide: R000619
     fec:
@@ -31081,6 +31858,9 @@
     district: 6
     party: Republican
     url: https://rulli.house.gov
+    office: 421 Cannon House Office Building
+    address: 421 Cannon House Office Building Washington DC 20515-3506
+    phone: 202-225-5705
 - id:
     bioguide: M001229
     fec:
@@ -31128,6 +31908,9 @@
     district: 10
     party: Democrat
     url: https://mciver.house.gov
+    office: 524 Cannon House Office Building
+    address: 524 Cannon House Office Building Washington DC 20515-3010
+    phone: 202-225-3436
 - id:
     bioguide: W000829
     fec:
@@ -31173,6 +31956,9 @@
     district: 8
     party: Republican
     url: https://wied.house.gov
+    office: 424 Cannon House Office Building
+    address: 424 Cannon House Office Building Washington DC 20515-4908
+    phone: 202-225-5665
 - id:
     bioguide: S001188
     thomas: '01981'
@@ -31262,6 +32048,9 @@
     party: Republican
     url: https://stutzman.house.gov
     rss_url: http://stutzman.house.gov/press_releases.rss
+    office: 404 Cannon House Office Building
+    address: 404 Cannon House Office Building Washington DC 20515-1403
+    phone: 202-225-4436
 - id:
     bioguide: C001123
     fec:
@@ -31311,6 +32100,9 @@
     district: 31
     party: Democrat
     url: https://cisneros.house.gov
+    office: 2463 Rayburn House Office Building
+    address: 2463 Rayburn House Office Building Washington DC 20515-0531
+    phone: 202-225-5256
 - id:
     bioguide: A000382
     lis: S428
@@ -31478,6 +32270,9 @@
     district: 0
     party: Republican
     url: https://begich.house.gov
+    office: 153 Cannon House Office Building
+    address: 153 Cannon House Office Building Washington DC 20515-0200
+    phone: 202-225-5765
 - id:
     bioguide: F000481
     fec:
@@ -31514,6 +32309,9 @@
     district: 2
     party: Democrat
     url: https://figures.house.gov
+    office: 225 Cannon House Office Building
+    address: 225 Cannon House Office Building Washington DC 20515-0102
+    phone: 202-225-4931
 - id:
     bioguide: A000381
     fec:
@@ -31550,6 +32348,9 @@
     district: 3
     party: Democrat
     url: https://ansari.house.gov
+    office: 461 Cannon House Office Building
+    address: 461 Cannon House Office Building Washington DC 20515-0303
+    phone: 202-225-4065
 - id:
     bioguide: H001098
     fec:
@@ -31587,6 +32388,9 @@
     district: 8
     party: Republican
     url: https://hamadeh.house.gov
+    office: 1722 Longworth House Office Building
+    address: 1722 Longworth House Office Building Washington DC 20515-0308
+    phone: 202-225-4576
 - id:
     bioguide: S001231
     fec:
@@ -31623,6 +32427,9 @@
     district: 12
     party: Democrat
     url: https://simon.house.gov
+    office: 271 Cannon House Office Building
+    address: 271 Cannon House Office Building Washington DC 20515-0512
+    phone: 202-225-2661
 - id:
     bioguide: G000605
     fec:
@@ -31659,6 +32466,9 @@
     district: 13
     party: Democrat
     url: https://gray.house.gov
+    office: 209 Cannon House Office Building
+    address: 209 Cannon House Office Building Washington DC 20515-0513
+    phone: 202-225-1947
 - id:
     bioguide: L000607
     fec:
@@ -31695,6 +32505,9 @@
     district: 16
     party: Democrat
     url: https://liccardo.house.gov
+    office: 1210 Longworth House Office Building
+    address: 1210 Longworth House Office Building Washington DC 20515-0516
+    phone: 202-225-8104
 - id:
     bioguide: W000830
     fec:
@@ -31731,6 +32544,9 @@
     district: 27
     party: Democrat
     url: https://whitesides.house.gov
+    office: 2350 Rayburn House Office Building
+    address: 2350 Rayburn House Office Building Washington DC 20515-0527
+    phone: 202-225-1956
 - id:
     bioguide: R000620
     fec:
@@ -31768,6 +32584,9 @@
     district: 29
     party: Democrat
     url: https://rivas.house.gov
+    office: 1414 Longworth House Office Building
+    address: 1414 Longworth House Office Building Washington DC 20515-0529
+    phone: 202-225-6131
 - id:
     bioguide: F000483
     fec:
@@ -31804,6 +32623,9 @@
     district: 30
     party: Democrat
     url: https://friedman.house.gov
+    office: 150 Cannon House Office Building
+    address: 150 Cannon House Office Building Washington DC 20515-0530
+    phone: 202-225-4176
 - id:
     bioguide: T000491
     fec:
@@ -31841,6 +32663,9 @@
     district: 45
     party: Democrat
     url: https://tran.house.gov
+    office: 221 Cannon House Office Building
+    address: 221 Cannon House Office Building Washington DC 20515-0545
+    phone: 202-225-2415
 - id:
     bioguide: M001241
     fec:
@@ -31878,6 +32703,9 @@
     district: 47
     party: Democrat
     url: https://min.house.gov
+    office: 1034 Longworth House Office Building
+    address: 1034 Longworth House Office Building Washington DC 20515-0547
+    phone: 202-225-5611
 - id:
     bioguide: H001100
     fec:
@@ -31914,6 +32742,9 @@
     district: 3
     party: Republican
     url: https://hurd.house.gov
+    office: 570 Cannon House Office Building
+    address: 570 Cannon House Office Building Washington DC 20515-0603
+    phone: 202-225-4676
 - id:
     bioguide: M001238
     fec:
@@ -31950,6 +32781,9 @@
     district: 0
     party: Democrat
     url: https://mcbride.house.gov
+    office: 1306 Longworth House Office Building
+    address: 1306 Longworth House Office Building Washington DC 20515-0800
+    phone: 202-225-4165
 - id:
     bioguide: H001099
     fec:
@@ -31986,6 +32820,9 @@
     district: 8
     party: Republican
     url: https://haridopolos.house.gov
+    office: 171 Cannon House Office Building
+    address: 171 Cannon House Office Building Washington DC 20515-0908
+    phone: 202-225-3671
 - id:
     bioguide: J000311
     fec:
@@ -32023,6 +32860,9 @@
     district: 3
     party: Republican
     url: https://jack.house.gov
+    office: 420 Cannon House Office Building
+    address: 420 Cannon House Office Building Washington DC 20515-1003
+    phone: 202-225-5901
 - id:
     bioguide: S001229
     fec:
@@ -32059,6 +32899,9 @@
     district: 6
     party: Republican
     url: https://shreve.house.gov
+    office: 224 Cannon House Office Building
+    address: 224 Cannon House Office Building Washington DC 20515-1406
+    phone: 202-225-3021
 - id:
     bioguide: M001233
     fec:
@@ -32094,6 +32937,9 @@
     district: 8
     party: Republican
     url: https://messmer.house.gov
+    office: 365 Cannon House Office Building
+    address: 365 Cannon House Office Building Washington DC 20515-1408
+    phone: 202-225-4636
 - id:
     bioguide: S001228
     fec:
@@ -32130,6 +32976,9 @@
     district: 2
     party: Republican
     url: https://schmidt.house.gov
+    office: 409 Cannon House Office Building
+    address: 409 Cannon House Office Building Washington DC 20515-1602
+    phone: 202-225-6601
 - id:
     bioguide: O000176
     fec:
@@ -32167,6 +33016,9 @@
     district: 2
     party: Democrat
     url: https://olszewski.house.gov
+    office: 1725 Longworth House Office Building
+    address: 1725 Longworth House Office Building Washington DC 20515-2002
+    phone: 202-225-3061
 - id:
     bioguide: E000301
     fec:
@@ -32204,6 +33056,9 @@
     district: 3
     party: Democrat
     url: https://elfreth.house.gov
+    office: 2201 Rayburn House Office Building
+    address: 2201 Rayburn House Office Building Washington DC 20515-2003
+    phone: 202-225-4016
 - id:
     bioguide: M001232
     fec:
@@ -32241,6 +33096,9 @@
     district: 6
     party: Democrat
     url: https://mcclaindelaney.house.gov
+    office: 1130 Longworth House Office Building
+    address: 1130 Longworth House Office Building Washington DC 20515-2006
+    phone: 202-225-2721
 - id:
     bioguide: M001237
     fec:
@@ -32278,6 +33136,9 @@
     district: 8
     party: Democrat
     url: https://mcdonaldrivet.house.gov
+    office: 2352 Rayburn House Office Building
+    address: 2352 Rayburn House Office Building Washington DC 20515-2208
+    phone: 202-225-3611
 - id:
     bioguide: M001234
     fec:
@@ -32315,6 +33176,9 @@
     district: 3
     party: Democrat
     url: https://morrison.house.gov
+    office: 248 Cannon House Office Building
+    address: 248 Cannon House Office Building Washington DC 20515-2303
+    phone: 202-225-2871
 - id:
     bioguide: B001324
     fec:
@@ -32353,6 +33217,9 @@
     district: 1
     party: Democrat
     url: https://bell.house.gov
+    office: 2239 Rayburn House Office Building
+    address: 2239 Rayburn House Office Building Washington DC 20515-2501
+    phone: 202-225-2406
 - id:
     bioguide: O000177
     fec:
@@ -32392,6 +33259,9 @@
     district: 3
     party: Republican
     url: https://onder.house.gov
+    office: 2447 Rayburn House Office Building
+    address: 2447 Rayburn House Office Building Washington DC 20515-2503
+    phone: 202-225-2956
 - id:
     bioguide: K000404
     fec:
@@ -32426,6 +33296,9 @@
     district: 0
     party: Republican
     url: https://king-hinds.house.gov
+    office: 425 Cannon House Office Building
+    address: 425 Cannon House Office Building Washington DC 20515-5201
+    phone: 202-225-2646
 - id:
     bioguide: D000634
     fec:
@@ -32463,6 +33336,9 @@
     district: 2
     party: Republican
     url: https://downing.house.gov
+    office: 2133 Rayburn House Office Building
+    address: 2133 Rayburn House Office Building Washington DC 20515-0001
+    phone: 202-225-3211
 - id:
     bioguide: H001102
     fec:
@@ -32501,6 +33377,9 @@
     district: 8
     party: Republican
     url: https://markharris.house.gov
+    office: 126 Cannon House Office Building
+    address: 126 Cannon House Office Building Washington DC 20515-3308
+    phone: 202-225-1976
 - id:
     bioguide: H001101
     fec:
@@ -32536,6 +33415,9 @@
     district: 10
     party: Republican
     url: https://harrigan.house.gov
+    office: 2434 Rayburn House Office Building
+    address: 2434 Rayburn House Office Building Washington DC 20515-3310
+    phone: 202-225-2576
 - id:
     bioguide: F000482
     fec:
@@ -32573,6 +33455,9 @@
     district: 0
     party: Republican
     url: https://fedorchak.house.gov
+    office: 2243 Rayburn House Office Building
+    address: 2243 Rayburn House Office Building Washington DC 20515-3400
+    phone: 202-225-2611
 - id:
     bioguide: G000604
     fec:
@@ -32610,6 +33495,9 @@
     district: 2
     party: Democrat
     url: https://goodlander.house.gov
+    office: 223 Cannon House Office Building
+    address: 223 Cannon House Office Building Washington DC 20515-2902
+    phone: 202-225-5206
 - id:
     bioguide: C001136
     fec:
@@ -32647,6 +33535,9 @@
     district: 3
     party: Democrat
     url: https://conaway.house.gov
+    office: 1022 Longworth House Office Building
+    address: 1022 Longworth House Office Building Washington DC 20515-3003
+    phone: 202-225-4765
 - id:
     bioguide: P000621
     fec:
@@ -32683,6 +33574,9 @@
     district: 9
     party: Democrat
     url: https://pou.house.gov
+    office: 2136 Rayburn House Office Building
+    address: 2136 Rayburn House Office Building Washington DC 20515-3009
+    phone: 202-225-5751
 - id:
     bioguide: G000602
     fec:
@@ -32721,6 +33615,9 @@
     district: 4
     party: Democrat
     url: https://gillen.house.gov
+    office: 428 Cannon House Office Building
+    address: 428 Cannon House Office Building Washington DC 20515-3204
+    phone: 202-225-5516
 - id:
     bioguide: L000606
     fec:
@@ -32757,6 +33654,9 @@
     district: 16
     party: Democrat
     url: https://latimer.house.gov
+    office: 1507 Longworth House Office Building
+    address: 1507 Longworth House Office Building Washington DC 20515-3216
+    phone: 202-225-2464
 - id:
     bioguide: R000622
     fec:
@@ -32793,6 +33693,9 @@
     district: 19
     party: Democrat
     url: https://riley.house.gov
+    office: 128 Cannon House Office Building
+    address: 128 Cannon House Office Building Washington DC 20515-3219
+    phone: 202-225-5441
 - id:
     bioguide: M001231
     fec:
@@ -32830,6 +33733,9 @@
     district: 22
     party: Democrat
     url: https://mannion.house.gov
+    office: 2230 Rayburn House Office Building
+    address: 2230 Rayburn House Office Building Washington DC 20515-3222
+    phone: 202-225-3701
 - id:
     bioguide: T000490
     fec:
@@ -32866,6 +33772,9 @@
     district: 2
     party: Republican
     url: https://taylor.house.gov
+    office: 325 Cannon House Office Building
+    address: 325 Cannon House Office Building Washington DC 20515-3502
+    phone: 202-225-3164
 - id:
     bioguide: D000635
     fec:
@@ -32903,6 +33812,9 @@
     district: 3
     party: Democrat
     url: https://dexter.house.gov
+    office: 1207 Longworth House Office Building
+    address: 1207 Longworth House Office Building Washington DC 20515-3703
+    phone: 202-225-4811
 - id:
     bioguide: B001326
     fec:
@@ -32940,6 +33852,9 @@
     district: 5
     party: Democrat
     url: https://bynum.house.gov
+    office: 1427 Longworth House Office Building
+    address: 1427 Longworth House Office Building Washington DC 20515-3705
+    phone: 202-225-5711
 - id:
     bioguide: H001103
     fec:
@@ -32975,6 +33890,9 @@
     district: 0
     party: Democrat
     url: https://hernandez.house.gov
+    office: 2232 Rayburn House Office Building
+    address: 2232 Rayburn House Office Building Washington DC 20515-5401
+    phone: 202-225-2615
 - id:
     bioguide: B001325
     fec:
@@ -33011,6 +33929,9 @@
     district: 3
     party: Republican
     url: https://sheribiggs.house.gov
+    office: 2349 Rayburn House Office Building
+    address: 2349 Rayburn House Office Building Washington DC 20515-4003
+    phone: 202-225-5301
 - id:
     bioguide: G000601
     fec:
@@ -33045,6 +33966,9 @@
     district: 12
     party: Republican
     url: https://craiggoldman.house.gov
+    office: 2465 Rayburn House Office Building
+    address: 2465 Rayburn House Office Building Washington DC 20515-4312
+    phone: 202-225-5071
 - id:
     bioguide: G000603
     fec:
@@ -33081,6 +34005,9 @@
     district: 26
     party: Republican
     url: https://gill.house.gov
+    office: 309 Cannon House Office Building
+    address: 309 Cannon House Office Building Washington DC 20515-4326
+    phone: 202-225-7772
 - id:
     bioguide: K000403
     fec:
@@ -33116,6 +34043,9 @@
     district: 4
     party: Republican
     url: https://mikekennedy.house.gov
+    office: 2238 Rayburn House Office Building
+    address: 2238 Rayburn House Office Building Washington DC 20515-4404
+    phone: 202-225-7751
 - id:
     bioguide: M001239
     fec:
@@ -33155,6 +34085,9 @@
     district: 5
     party: Republican
     url: https://mcguire.house.gov
+    office: 107 Cannon House Office Building
+    address: 107 Cannon House Office Building Washington DC 20515-4605
+    phone: 202-225-4711
 - id:
     bioguide: V000138
     fec:
@@ -33192,6 +34125,9 @@
     district: 7
     party: Democrat
     url: https://vindman.house.gov
+    office: 2439 Rayburn House Office Building
+    address: 2439 Rayburn House Office Building Washington DC 20515-4607
+    phone: 202-225-2815
 - id:
     bioguide: S001230
     fec:
@@ -33228,6 +34164,9 @@
     district: 10
     party: Democrat
     url: https://subramanyam.house.gov
+    office: 2417 Rayburn House Office Building
+    address: 2417 Rayburn House Office Building Washington DC 20515-4610
+    phone: 202-225-5136
 - id:
     bioguide: B001322
     fec:
@@ -33263,6 +34202,9 @@
     district: 5
     party: Republican
     url: https://baumgartner.house.gov
+    office: 244 Cannon House Office Building
+    address: 244 Cannon House Office Building Washington DC 20515-4705
+    phone: 202-225-2006
 - id:
     bioguide: R000621
     fec:
@@ -33300,6 +34242,9 @@
     district: 6
     party: Democrat
     url: https://randall.house.gov
+    office: 1533 Longworth House Office Building
+    address: 1533 Longworth House Office Building Washington DC 20515-4706
+    phone: 202-225-5916
 - id:
     bioguide: M001235
     fec:
@@ -33335,6 +34280,9 @@
     district: 2
     party: Republican
     url: https://rileymoore.house.gov
+    office: 444 Cannon House Office Building
+    address: 444 Cannon House Office Building Washington DC 20515-4802
+    phone: 202-225-2711
 - id:
     bioguide: J000312
     lis: S437
@@ -33452,6 +34400,9 @@
     district: 1
     party: Republican
     url: https://patronis.house.gov
+    office: 142 Cannon House Office Building
+    address: 142 Cannon House Office Building Washington DC 20515-0901
+    phone: 202-225-4136
 - id:
     bioguide: F000484
     fec:
@@ -33491,6 +34442,9 @@
     district: 6
     party: Republican
     url: https://fine.house.gov
+    office: 251 Cannon House Office Building
+    address: 251 Cannon House Office Building Washington DC 20515-0906
+    phone: 202-225-2706
 - id:
     bioguide: W000831
     fec:
@@ -33526,6 +34480,9 @@
     district: 11
     party: Democrat
     url: https://walkinshaw.house.gov
+    office: 2464 Rayburn House Office Building
+    address: 2464 Rayburn House Office Building Washington DC 20515-4611
+    phone: 202-225-1492
 - id:
     bioguide: G000606
     fec:
@@ -33562,6 +34519,9 @@
     district: 7
     party: Democrat
     url: https://grijalva.house.gov
+    office: 1410 Longworth House Office Building
+    address: 1410 Longworth House Office Building Washington DC 20515-0307
+    phone: 202-225-2435
 - id:
     bioguide: V000139
     fec:
@@ -33597,6 +34557,9 @@
     district: 7
     party: Republican
     url: https://vanepps.house.gov
+    office: 2429 Rayburn House Office Building
+    address: 2429 Rayburn House Office Building Washington DC 20515-4207
+    phone: 202-225-2811
 - id:
     bioguide: M001245
     fec:
@@ -33633,6 +34596,9 @@
     district: 18
     party: Democrat
     url: https://menefee.house.gov
+    office: 568 Cannon House Office Building
+    address: 568 Cannon House Office Building Washington DC 20515-4318
+    phone: 202-225-3816
 - id:
     bioguide: F000485
     fec:
@@ -33667,6 +34633,9 @@
     district: 14
     party: Republican
     url: https://fuller.house.gov
+    office: 422 Cannon House Office Building
+    address: 422 Cannon House Office Building Washington DC 20515-1014
+    phone: 202-225-5211
 - id:
     bioguide: M001246
     fec:
@@ -33701,6 +34670,9 @@
     district: 11
     party: Democrat
     url: https://mejia.house.gov
+    office: 2455 Rayburn House Office Building
+    address: 2455 Rayburn House Office Building Washington DC 20515-3011
+    phone: 202-225-5034
 - id:
     bioguide: W000832
     fec:
@@ -33734,6 +34706,9 @@
     district: 14
     party: Democrat
     url: https://wahab.house.gov/
+    office: 103 Cannon House Office Building
+    address: 103 Cannon House Office Building Washington DC 20515-0514
+    phone: 202-225-5065
 - id:
     bioguide: T000493
     fec:
@@ -33765,6 +34740,9 @@
     state: OK
     district: 1
     party: Republican
+    office: 451 Cannon House Office Building
+    address: 451 Cannon House Office Building Washington DC 20515-3601
+    phone: 202-225-2211
 - id:
     bioguide: B000944
     thomas: '00136'
@@ -33932,6 +34910,9 @@
     district: 8
     party: Democrat
     url: http://www.house.gov/bean
+    office: 464 Cannon House Office Building
+    address: 464 Cannon House Office Building Washington DC 20515-1308
+    phone: 202-225-3711
 - id:
     bioguide: S001153
     thomas: '01636'
@@ -33996,6 +34977,9 @@
     district: 38
     party: Democrat
     url: http://solis.house.gov
+    office: 460 Cannon House Office Building
+    address: 460 Cannon House Office Building Washington DC 20515-0538
+    phone: 202-225-4111
 - id:
     bioguide: M001209
     fec:
@@ -34033,6 +35017,9 @@
     district: 1
     party: Democrat
     url: https://mcadams.house.gov
+    office: 2342 Rayburn House Office Building
+    address: 2342 Rayburn House Office Building Washington DC 20515-4401
+    phone: 202-225-3011
 - id:
     bioguide: L000591
     fec:
@@ -34081,6 +35068,9 @@
     district: 2
     party: Democrat
     url: https://luria.house.gov
+    office: 446 Cannon House Office Building
+    address: 446 Cannon House Office Building Washington DC 20515-4602
+    phone: 202-225-4215
 - id:
     bioguide: A000376
     fec:
@@ -34139,6 +35129,9 @@
     district: 33
     party: Democrat
     url: https://allred.house.gov
+    office: 346 Cannon House Office Building
+    address: 346 Cannon House Office Building Washington DC 20515-4333
+    phone: 202-225-9897
 - id:
     bioguide: C001054
     fec:
@@ -34188,6 +35181,9 @@
     district: 1
     party: Republican
     url: https://carl.house.gov
+    office: 245 Cannon House Office Building
+    address: 245 Cannon House Office Building Washington DC 20515-0101
+    phone: 202-225-2901
 - id:
     bioguide: P000619
     fec:
@@ -34252,6 +35248,9 @@
     state: AZ
     district: 1
     party: Democrat
+    office: 1039 Longworth House Office Building
+    address: 1039 Longworth House Office Building Washington DC 20515-0301
+    phone: 202-225-2190
 - id:
     bioguide: L000616
     govtrack: 457048
@@ -34268,6 +35267,9 @@
     state: AZ
     district: 5
     party: Republican
+    office: 143 Cannon House Office Building
+    address: 143 Cannon House Office Building Washington DC 20515-0305
+    phone: 202-225-2635
 - id:
     bioguide: M001247
     govtrack: 457049
@@ -34284,6 +35286,9 @@
     state: AZ
     district: 6
     party: Democrat
+    office: 1523 Longworth House Office Building
+    address: 1523 Longworth House Office Building Washington DC 20515-0306
+    phone: 202-225-2542
 - id:
     bioguide: M001254
     govtrack: 457050
@@ -34300,6 +35305,9 @@
     state: CA
     district: 1
     party: Democrat
+    office: 1505 Longworth House Office Building
+    address: 1505 Longworth House Office Building Washington DC 20515-0501
+    phone: 202-225-3076
 - id:
     bioguide: J000315
     govtrack: 457051
@@ -34316,6 +35324,9 @@
     state: CA
     district: 4
     party: Democrat
+    office: 268 Cannon House Office Building
+    address: 268 Cannon House Office Building Washington DC 20515-0504
+    phone: 202-225-3311
 - id:
     bioguide: P000624
     govtrack: 457052
@@ -34333,6 +35344,9 @@
     state: CA
     district: 6
     party: Democrat
+    office: 1524 Longworth House Office Building
+    address: 1524 Longworth House Office Building Washington DC 20515-0506
+    phone: 202-225-2523
 - id:
     bioguide: W000834
     govtrack: 457053
@@ -34349,6 +35363,9 @@
     state: CA
     district: 11
     party: Democrat
+    office: 1513 Longworth House Office Building
+    address: 1513 Longworth House Office Building Washington DC 20515-0511
+    phone: 202-225-4965
 - id:
     bioguide: V000140
     govtrack: 457054
@@ -34365,6 +35382,9 @@
     state: CA
     district: 22
     party: Democrat
+    office: 1318 Longworth House Office Building
+    address: 1318 Longworth House Office Building Washington DC 20515-0522
+    phone: 202-225-4695
 - id:
     bioguide: I000059
     govtrack: 457055
@@ -34382,6 +35402,9 @@
     state: CA
     district: 26
     party: Democrat
+    office: 1107 Longworth House Office Building
+    address: 1107 Longworth House Office Building Washington DC 20515-0526
+    phone: 202-225-5811
 - id:
     bioguide: G000617
     govtrack: 457056
@@ -34398,6 +35421,9 @@
     state: CA
     district: 34
     party: Democrat
+    office: 122 Cannon House Office Building
+    address: 122 Cannon House Office Building Washington DC 20515-0534
+    phone: 202-225-6235
 - id:
     bioguide: V000142
     govtrack: 457057
@@ -34414,6 +35440,9 @@
     state: CA
     district: 48
     party: Democrat
+    office: 1319 Longworth House Office Building
+    address: 1319 Longworth House Office Building Washington DC 20515-0548
+    phone: 202-225-5672
 - id:
     bioguide: K000410
     govtrack: 457058
@@ -34430,6 +35459,9 @@
     state: CO
     district: 1
     party: Democrat
+    office: 512 Cannon House Office Building
+    address: 512 Cannon House Office Building Washington DC 20515-0601
+    phone: 202-225-4431
 - id:
     bioguide: L000615
     govtrack: 457059
@@ -34446,6 +35478,9 @@
     state: CO
     district: 4
     party: Democrat
+    office: 1105 Longworth House Office Building
+    address: 1105 Longworth House Office Building Washington DC 20515-0604
+    phone: 202-225-4761
 - id:
     bioguide: K000409
     govtrack: 457060
@@ -34462,6 +35497,9 @@
     state: CO
     district: 5
     party: Democrat
+    office: 1233 Longworth House Office Building
+    address: 1233 Longworth House Office Building Washington DC 20515-0605
+    phone: 202-225-4422
 - id:
     bioguide: R000623
     govtrack: 457061
@@ -34478,6 +35516,9 @@
     state: CO
     district: 8
     party: Democrat
+    office: 1005 Longworth House Office Building
+    address: 1005 Longworth House Office Building Washington DC 20515-0001
+    phone: 202-225-5625
 - id:
     bioguide: B001334
     govtrack: 457062
@@ -34494,6 +35535,9 @@
     state: CT
     district: 1
     party: Democrat
+    office: 1224 Longworth House Office Building
+    address: 1224 Longworth House Office Building Washington DC 20515-0701
+    phone: 202-225-2265
 - id:
     bioguide: W000835
     govtrack: 457063
@@ -34511,6 +35555,9 @@
     state: DC
     district: 0
     party: Democrat
+    office: 1431 Longworth House Office Building
+    address: 1431 Longworth House Office Building Washington DC 20515-5101
+    phone: 202-225-8050
 - id:
     bioguide: R000624
     govtrack: 457064
@@ -34528,6 +35575,9 @@
     state: FL
     district: 2
     party: Republican
+    office: 1009 Longworth House Office Building
+    address: 1009 Longworth House Office Building Washington DC 20515-0902
+    phone: 202-225-5235
 - id:
     bioguide: E000302
     govtrack: 457065
@@ -34544,6 +35594,9 @@
     state: FL
     district: 7
     party: Republican
+    office: 1504 Longworth House Office Building
+    address: 1504 Longworth House Office Building Washington DC 20515-0907
+    phone: 202-225-4035
 - id:
     bioguide: S001233
     govtrack: 457066
@@ -34560,6 +35613,9 @@
     state: FL
     district: 11
     party: Republican
+    office: 1708 Longworth House Office Building
+    address: 1708 Longworth House Office Building Washington DC 20515-0911
+    phone: 202-225-1002
 - id:
     bioguide: G000612
     govtrack: 457067
@@ -34576,6 +35632,9 @@
     state: FL
     district: 16
     party: Republican
+    office: 124 Cannon House Office Building
+    address: 124 Cannon House Office Building Washington DC 20515-0916
+    phone: 202-225-5015
 - id:
     bioguide: S001234
     govtrack: 457068
@@ -34592,6 +35651,9 @@
     state: FL
     district: 19
     party: Republican
+    office: 120 Cannon House Office Building
+    address: 120 Cannon House Office Building Washington DC 20515-0919
+    phone: 202-225-2536
 - id:
     bioguide: D000637
     govtrack: 457069
@@ -34609,6 +35671,9 @@
     state: FL
     district: 22
     party: Democrat
+    office: 1408 Longworth House Office Building
+    address: 1408 Longworth House Office Building Washington DC 20515-0922
+    phone: 202-225-1313
 - id:
     bioguide: G000614
     govtrack: 457070
@@ -34627,6 +35692,9 @@
     state: FL
     district: 24
     party: Democrat
+    office: 1517 Longworth House Office Building
+    address: 1517 Longworth House Office Building Washington DC 20515-0924
+    phone: 202-225-4506
 - id:
     bioguide: K000406
     govtrack: 457071
@@ -34643,6 +35711,9 @@
     state: GA
     district: 1
     party: Republican
+    office: 448 Cannon House Office Building
+    address: 448 Cannon House Office Building Washington DC 20515-1001
+    phone: 202-225-5831
 - id:
     bioguide: G000611
     govtrack: 457072
@@ -34659,6 +35730,9 @@
     state: GA
     district: 10
     party: Republican
+    office: 1740 Longworth House Office Building
+    address: 1740 Longworth House Office Building Washington DC 20515-1010
+    phone: 202-225-4101
 - id:
     bioguide: C001138
     govtrack: 457073
@@ -34677,6 +35751,9 @@
     state: GA
     district: 11
     party: Republican
+    office: 2241 Rayburn House Office Building
+    address: 2241 Rayburn House Office Building Washington DC 20515-1011
+    phone: 202-225-2931
 - id:
     bioguide: C001140
     govtrack: 457074
@@ -34693,6 +35770,9 @@
     state: GA
     district: 13
     party: Democrat
+    office: 1432 Longworth House Office Building
+    address: 1432 Longworth House Office Building Washington DC 20515-1013
+    phone: 202-225-2939
 - id:
     bioguide: L000608
     govtrack: 457075
@@ -34710,6 +35790,9 @@
     state: GU
     district: 0
     party: Democrat
+    office: 1221 Longworth House Office Building
+    address: 1221 Longworth House Office Building Washington DC 20515-5301
+    phone: 202-225-1188
 - id:
     bioguide: B001338
     govtrack: 457076
@@ -34726,6 +35809,9 @@
     state: IA
     district: 1
     party: Democrat
+    office: 1029 Longworth House Office Building
+    address: 1029 Longworth House Office Building Washington DC 20515-1501
+    phone: 202-225-6576
 - id:
     bioguide: J000314
     govtrack: 457077
@@ -34742,6 +35828,9 @@
     state: IA
     district: 2
     party: Democrat
+    office: 1626 Longworth House Office Building
+    address: 1626 Longworth House Office Building Washington DC 20515-1502
+    phone: 202-225-2911
 - id:
     bioguide: T000497
     govtrack: 457078
@@ -34758,6 +35847,9 @@
     state: IA
     district: 3
     party: Democrat
+    office: 1429 Longworth House Office Building
+    address: 1429 Longworth House Office Building Washington DC 20515-1503
+    phone: 202-225-5476
 - id:
     bioguide: M001248
     govtrack: 457079
@@ -34774,6 +35866,9 @@
     state: IA
     district: 4
     party: Republican
+    office: 328 Cannon House Office Building
+    address: 328 Cannon House Office Building Washington DC 20515-1504
+    phone: 202-225-4426
 - id:
     bioguide: B001331
     govtrack: 457080
@@ -34790,6 +35885,9 @@
     state: IL
     district: 2
     party: Democrat
+    office: 1217 Longworth House Office Building
+    address: 1217 Longworth House Office Building Washington DC 20515-1302
+    phone: 202-225-0773
 - id:
     bioguide: G000615
     govtrack: 457081
@@ -34806,6 +35904,9 @@
     state: IL
     district: 4
     party: Democrat
+    office: 1007 Longworth House Office Building
+    address: 1007 Longworth House Office Building Washington DC 20515-1304
+    phone: 202-225-8203
 - id:
     bioguide: F000486
     govtrack: 457082
@@ -34823,6 +35924,9 @@
     state: IL
     district: 7
     party: Democrat
+    office: 151 Cannon House Office Building
+    address: 151 Cannon House Office Building Washington DC 20515-1307
+    phone: 202-225-5006
 - id:
     bioguide: B001339
     govtrack: 457083
@@ -34839,6 +35943,9 @@
     state: IL
     district: 9
     party: Democrat
+    office: 1641 Longworth House Office Building
+    address: 1641 Longworth House Office Building Washington DC 20515-1309
+    phone: 202-225-2111
 - id:
     bioguide: F000487
     govtrack: 457084
@@ -34855,6 +35962,9 @@
     state: IN
     district: 5
     party: Democrat
+    office: 1223 Longworth House Office Building
+    address: 1223 Longworth House Office Building Washington DC 20515-1405
+    phone: 202-225-2276
 - id:
     bioguide: G000609
     govtrack: 457085
@@ -34871,6 +35981,9 @@
     state: KY
     district: 4
     party: Republican
+    office: 1433 Longworth House Office Building
+    address: 1433 Longworth House Office Building Washington DC 20515-1704
+    phone: 202-225-3465
 - id:
     bioguide: D000636
     govtrack: 457086
@@ -34887,6 +36000,9 @@
     state: KY
     district: 6
     party: Democrat
+    office: 1113 Longworth House Office Building
+    address: 1113 Longworth House Office Building Washington DC 20515-1706
+    phone: 202-225-4706
 - id:
     bioguide: F000490
     govtrack: 457087
@@ -34903,6 +36019,9 @@
     state: LA
     district: 5
     party: Republican
+    office: 1127 Longworth House Office Building
+    address: 1127 Longworth House Office Building Washington DC 20515-1805
+    phone: 202-225-8490
 - id:
     bioguide: M001255
     govtrack: 457088
@@ -34919,6 +36038,9 @@
     state: LA
     district: 6
     party: Republican
+    office: 1122 Longworth House Office Building
+    address: 1122 Longworth House Office Building Washington DC 20515-1806
+    phone: 202-225-3901
 - id:
     bioguide: K000407
     govtrack: 457089
@@ -34936,6 +36058,9 @@
     state: MA
     district: 6
     party: Democrat
+    office: 2445 Rayburn House Office Building
+    address: 2445 Rayburn House Office Building Washington DC 20515-2106
+    phone: 202-225-8020
 - id:
     bioguide: B001340
     govtrack: 457090
@@ -34952,6 +36077,9 @@
     state: MD
     district: 5
     party: Democrat
+    office: 1317 Longworth House Office Building
+    address: 1317 Longworth House Office Building Washington DC 20515-2005
+    phone: 202-225-4131
 - id:
     bioguide: L000612
     govtrack: 457091
@@ -34969,6 +36097,9 @@
     state: ME
     district: 2
     party: Republican
+    office: 1719 Longworth House Office Building
+    address: 1719 Longworth House Office Building Washington DC 20515-1902
+    phone: 202-225-6306
 - id:
     bioguide: M001250
     govtrack: 457092
@@ -34985,6 +36116,9 @@
     state: MI
     district: 4
     party: Democrat
+    office: 154 Cannon House Office Building
+    address: 154 Cannon House Office Building Washington DC 20515-2204
+    phone: 202-225-4401
 - id:
     bioguide: L000611
     govtrack: 457093
@@ -35001,6 +36135,9 @@
     state: MI
     district: 7
     party: Democrat
+    office: 1529 Longworth House Office Building
+    address: 1529 Longworth House Office Building Washington DC 20515-2207
+    phone: 202-225-4872
 - id:
     bioguide: H001107
     govtrack: 457094
@@ -35017,6 +36154,9 @@
     state: MI
     district: 10
     party: Democrat
+    office: 1023 Longworth House Office Building
+    address: 1023 Longworth House Office Building Washington DC 20515-2210
+    phone: 202-225-4961
 - id:
     bioguide: M001252
     govtrack: 457095
@@ -35033,6 +36173,9 @@
     state: MI
     district: 11
     party: Democrat
+    office: 1320 Longworth House Office Building
+    address: 1320 Longworth House Office Building Washington DC 20515-2211
+    phone: 202-225-8171
 - id:
     bioguide: M001249
     govtrack: 457096
@@ -35049,6 +36192,9 @@
     state: MI
     district: 13
     party: Democrat
+    office: 1730 Longworth House Office Building
+    address: 1730 Longworth House Office Building Washington DC 20515-2213
+    phone: 202-225-5802
 - id:
     bioguide: J000318
     govtrack: 457097
@@ -35065,6 +36211,9 @@
     state: MN
     district: 1
     party: Democrat
+    office: 2418 Rayburn House Office Building
+    address: 2418 Rayburn House Office Building Washington DC 20515-2301
+    phone: 202-225-2472
 - id:
     bioguide: L000609
     govtrack: 457098
@@ -35081,6 +36230,9 @@
     state: MN
     district: 2
     party: Democrat
+    office: 1609 Longworth House Office Building
+    address: 1609 Longworth House Office Building Washington DC 20515-2302
+    phone: 202-225-2271
 - id:
     bioguide: W000836
     govtrack: 457099
@@ -35097,6 +36249,9 @@
     state: MO
     district: 2
     party: Democrat
+    office: 1323 Longworth House Office Building
+    address: 1323 Longworth House Office Building Washington DC 20515-2502
+    phone: 202-225-1621
 - id:
     bioguide: S001235
     govtrack: 457100
@@ -35113,6 +36268,9 @@
     state: MO
     district: 6
     party: Republican
+    office: 324 Cannon House Office Building
+    address: 324 Cannon House Office Building Washington DC 20515-2506
+    phone: 202-225-7041
 - id:
     bioguide: F000488
     govtrack: 457101
@@ -35129,6 +36287,9 @@
     state: MT
     district: 1
     party: Democrat
+    office: 2351 Rayburn House Office Building
+    address: 2351 Rayburn House Office Building Washington DC 20515-2600
+    phone: 202-225-5628
 - id:
     bioguide: S001242
     govtrack: 457102
@@ -35147,6 +36308,9 @@
     state: NC
     district: 3
     party: Democrat
+    office: 407 Cannon House Office Building
+    address: 407 Cannon House Office Building Washington DC 20515-3303
+    phone: 202-225-3415
 - id:
     bioguide: H001110
     govtrack: 457103
@@ -35163,6 +36327,9 @@
     state: NC
     district: 5
     party: Democrat
+    office: 2462 Rayburn House Office Building
+    address: 2462 Rayburn House Office Building Washington DC 20515-3305
+    phone: 202-225-2071
 - id:
     bioguide: J000313
     govtrack: 457104
@@ -35179,6 +36346,9 @@
     state: NC
     district: 6
     party: Democrat
+    office: 1520 Longworth House Office Building
+    address: 1520 Longworth House Office Building Washington DC 20515-3306
+    phone: 202-225-3065
 - id:
     bioguide: O000178
     govtrack: 457105
@@ -35196,6 +36366,9 @@
     state: NC
     district: 9
     party: Democrat
+    office: 1616 Longworth House Office Building
+    address: 1616 Longworth House Office Building Washington DC 20515-3309
+    phone: 202-225-3715
 - id:
     bioguide: A000386
     govtrack: 457106
@@ -35212,6 +36385,9 @@
     state: NC
     district: 11
     party: Democrat
+    office: 1632 Longworth House Office Building
+    address: 1632 Longworth House Office Building Washington DC 20515-3311
+    phone: 202-225-6401
 - id:
     bioguide: B001332
     govtrack: 457107
@@ -35228,6 +36404,9 @@
     state: NC
     district: 13
     party: Democrat
+    office: 1208 Longworth House Office Building
+    address: 1208 Longworth House Office Building Washington DC 20515-3313
+    phone: 202-225-4531
 - id:
     bioguide: W000833
     govtrack: 457108
@@ -35244,6 +36423,9 @@
     state: NC
     district: 14
     party: Democrat
+    office: 2459 Rayburn House Office Building
+    address: 2459 Rayburn House Office Building Washington DC 20515-0001
+    phone: 202-225-5634
 - id:
     bioguide: P000626
     govtrack: 457109
@@ -35260,6 +36442,9 @@
     state: NE
     district: 2
     party: Democrat
+    office: 1607 Longworth House Office Building
+    address: 1607 Longworth House Office Building Washington DC 20515-2702
+    phone: 202-225-4155
 - id:
     bioguide: S001239
     govtrack: 457110
@@ -35276,6 +36461,9 @@
     state: NH
     district: 1
     party: Democrat
+    office: 1222 Longworth House Office Building
+    address: 1222 Longworth House Office Building Washington DC 20515-2901
+    phone: 202-225-5456
 - id:
     bioguide: M001253
     govtrack: 457111
@@ -35292,6 +36480,9 @@
     state: NJ
     district: 2
     party: Democrat
+    office: 1337 Longworth House Office Building
+    address: 1337 Longworth House Office Building Washington DC 20515-3002
+    phone: 202-225-6572
 - id:
     bioguide: B001337
     govtrack: 457112
@@ -35309,6 +36500,9 @@
     state: NJ
     district: 7
     party: Democrat
+    office: 2160 Rayburn House Office Building
+    address: 2160 Rayburn House Office Building Washington DC 20515-3007
+    phone: 202-225-5361
 - id:
     bioguide: H001108
     govtrack: 457113
@@ -35325,6 +36519,9 @@
     state: NJ
     district: 12
     party: Democrat
+    office: 2458 Rayburn House Office Building
+    address: 2458 Rayburn House Office Building Washington DC 20515-3012
+    phone: 202-225-5801
 - id:
     bioguide: B001336
     govtrack: 457114
@@ -35341,6 +36538,9 @@
     state: NV
     district: 2
     party: Democrat
+    office: 121 Cannon House Office Building
+    address: 121 Cannon House Office Building Washington DC 20515-2802
+    phone: 202-225-6155
 - id:
     bioguide: V000141
     govtrack: 457115
@@ -35357,6 +36557,9 @@
     state: NY
     district: 7
     party: Democrat
+    office: 1519 Longworth House Office Building
+    address: 1519 Longworth House Office Building Washington DC 20515-3207
+    phone: 202-225-2361
 - id:
     bioguide: L000613
     govtrack: 457116
@@ -35373,6 +36576,9 @@
     state: NY
     district: 10
     party: Democrat
+    office: 1610 Longworth House Office Building
+    address: 1610 Longworth House Office Building Washington DC 20515-3210
+    phone: 202-225-7944
 - id:
     bioguide: L000610
     govtrack: 457117
@@ -35389,6 +36595,9 @@
     state: NY
     district: 12
     party: Democrat
+    office: 2442 Rayburn House Office Building
+    address: 2442 Rayburn House Office Building Washington DC 20515-3212
+    phone: 202-225-5635
 - id:
     bioguide: A000385
     govtrack: 457118
@@ -35405,6 +36614,9 @@
     state: NY
     district: 13
     party: Democrat
+    office: 1415 Longworth House Office Building
+    address: 1415 Longworth House Office Building Washington DC 20515-3213
+    phone: 202-225-4365
 - id:
     bioguide: C001142
     govtrack: 457119
@@ -35421,6 +36633,9 @@
     state: NY
     district: 17
     party: Democrat
+    office: 1605 Longworth House Office Building
+    address: 1605 Longworth House Office Building Washington DC 20515-3217
+    phone: 202-225-6506
 - id:
     bioguide: C001139
     govtrack: 457120
@@ -35438,6 +36653,9 @@
     state: NY
     district: 21
     party: Republican
+    office: 1305 Longworth House Office Building
+    address: 1305 Longworth House Office Building Washington DC 20515-3221
+    phone: 202-225-4611
 - id:
     bioguide: P000623
     govtrack: 457121
@@ -35454,6 +36672,9 @@
     state: OH
     district: 7
     party: Democrat
+    office: 1628 Longworth House Office Building
+    address: 1628 Longworth House Office Building Washington DC 20515-3507
+    phone: 202-225-3876
 - id:
     bioguide: K000408
     govtrack: 457122
@@ -35470,6 +36691,9 @@
     state: OH
     district: 10
     party: Democrat
+    office: 1213 Longworth House Office Building
+    address: 1213 Longworth House Office Building Washington DC 20515-3510
+    phone: 202-225-6465
 - id:
     bioguide: L000617
     govtrack: 457123
@@ -35487,6 +36711,9 @@
     state: OH
     district: 15
     party: Democrat
+    office: 2453 Rayburn House Office Building
+    address: 2453 Rayburn House Office Building Washington DC 20515-3515
+    phone: 202-225-2015
 - id:
     bioguide: H001105
     govtrack: 457124
@@ -35503,6 +36730,9 @@
     state: PA
     district: 1
     party: Democrat
+    office: 152 Cannon House Office Building
+    address: 152 Cannon House Office Building Washington DC 20515-3801
+    phone: 202-225-4276
 - id:
     bioguide: R000625
     govtrack: 457125
@@ -35520,6 +36750,9 @@
     state: PA
     district: 3
     party: Democrat
+    office: 125 Cannon House Office Building
+    address: 125 Cannon House Office Building Washington DC 20515-3803
+    phone: 202-225-4001
 - id:
     bioguide: B001335
     govtrack: 457126
@@ -35537,6 +36770,9 @@
     state: PA
     district: 7
     party: Democrat
+    office: 1404 Longworth House Office Building
+    address: 1404 Longworth House Office Building Washington DC 20515-3807
+    phone: 202-225-6411
 - id:
     bioguide: C001144
     govtrack: 457127
@@ -35554,6 +36790,9 @@
     state: PA
     district: 8
     party: Democrat
+    office: 1117 Longworth House Office Building
+    address: 1117 Longworth House Office Building Washington DC 20515-3808
+    phone: 202-225-5546
 - id:
     bioguide: S001237
     govtrack: 457128
@@ -35570,6 +36809,9 @@
     state: PA
     district: 10
     party: Democrat
+    office: 1339 Longworth House Office Building
+    address: 1339 Longworth House Office Building Washington DC 20515-3810
+    phone: 202-225-5836
 - id:
     bioguide: L000614
     govtrack: 457129
@@ -35586,6 +36828,9 @@
     state: SC
     district: 1
     party: Democrat
+    office: 1531 Longworth House Office Building
+    address: 1531 Longworth House Office Building Washington DC 20515-4001
+    phone: 202-225-3176
 - id:
     bioguide: C001143
     govtrack: 457130
@@ -35602,6 +36847,9 @@
     state: SC
     district: 5
     party: Republican
+    office: 1713 Longworth House Office Building
+    address: 1713 Longworth House Office Building Washington DC 20515-4005
+    phone: 202-225-5501
 - id:
     bioguide: J000316
     govtrack: 457131
@@ -35619,6 +36867,9 @@
     state: SD
     district: 0
     party: Republican
+    office: 1424 Longworth House Office Building
+    address: 1424 Longworth House Office Building Washington DC 20515-4100
+    phone: 202-225-2801
 - id:
     bioguide: B001333
     govtrack: 457132
@@ -35635,6 +36886,9 @@
     state: TN
     district: 4
     party: Democrat
+    office: 1133 Longworth House Office Building
+    address: 1133 Longworth House Office Building Washington DC 20515-4204
+    phone: 202-225-6831
 - id:
     bioguide: H001106
     govtrack: 457133
@@ -35651,6 +36905,9 @@
     state: TN
     district: 5
     party: Republican
+    office: 1013 Longworth House Office Building
+    address: 1013 Longworth House Office Building Washington DC 20515-4205
+    phone: 202-225-4311
 - id:
     bioguide: G000610
     govtrack: 457134
@@ -35667,6 +36924,9 @@
     state: TN
     district: 6
     party: Republican
+    office: 228 Cannon House Office Building
+    address: 228 Cannon House Office Building Washington DC 20515-4206
+    phone: 202-225-4231
 - id:
     bioguide: T000495
     govtrack: 457135
@@ -35683,6 +36943,9 @@
     state: TN
     district: 9
     party: Republican
+    office: 1630 Longworth House Office Building
+    address: 1630 Longworth House Office Building Washington DC 20515-4209
+    phone: 202-225-3265
 - id:
     bioguide: T000494
     govtrack: 457136
@@ -35699,6 +36962,9 @@
     state: TX
     district: 2
     party: Republican
+    office: 1508 Longworth House Office Building
+    address: 1508 Longworth House Office Building Washington DC 20515-4302
+    phone: 202-225-6565
 - id:
     bioguide: S001241
     govtrack: 457137
@@ -35715,6 +36981,9 @@
     state: TX
     district: 8
     party: Republican
+    office: 1721 Longworth House Office Building
+    address: 1721 Longworth House Office Building Washington DC 20515-4308
+    phone: 202-225-4901
 - id:
     bioguide: G000618
     govtrack: 457138
@@ -35731,6 +37000,9 @@
     state: TX
     district: 9
     party: Democrat
+    office: 1419 Longworth House Office Building
+    address: 1419 Longworth House Office Building Washington DC 20515-4309
+    phone: 202-225-7508
 - id:
     bioguide: G000613
     govtrack: 457139
@@ -35747,6 +37019,9 @@
     state: TX
     district: 10
     party: Republican
+    office: 426 Cannon House Office Building
+    address: 426 Cannon House Office Building Washington DC 20515-4310
+    phone: 202-225-2401
 - id:
     bioguide: P000627
     govtrack: 457140
@@ -35763,6 +37038,9 @@
     state: TX
     district: 15
     party: Democrat
+    office: 1232 Longworth House Office Building
+    address: 1232 Longworth House Office Building Washington DC 20515-4315
+    phone: 202-225-9901
 - id:
     bioguide: S001240
     govtrack: 457141
@@ -35779,6 +37057,9 @@
     state: TX
     district: 19
     party: Republican
+    office: 1027 Longworth House Office Building
+    address: 1027 Longworth House Office Building Washington DC 20515-4319
+    phone: 202-225-4005
 - id:
     bioguide: T000492
     govtrack: 457142
@@ -35795,6 +37076,9 @@
     state: TX
     district: 21
     party: Republican
+    office: 1032 Longworth House Office Building
+    address: 1032 Longworth House Office Building Washington DC 20515-4321
+    phone: 202-225-4236
 - id:
     bioguide: N000195
     govtrack: 457143
@@ -35812,6 +37096,9 @@
     state: TX
     district: 22
     party: Republican
+    office: 1239 Longworth House Office Building
+    address: 1239 Longworth House Office Building Washington DC 20515-4322
+    phone: 202-225-5951
 - id:
     bioguide: P000625
     govtrack: 457144
@@ -35828,6 +37115,9 @@
     state: TX
     district: 23
     party: Democrat
+    office: 1205 Longworth House Office Building
+    address: 1205 Longworth House Office Building Washington DC 20515-4323
+    phone: 202-225-4511
 - id:
     bioguide: H001109
     govtrack: 457145
@@ -35846,6 +37136,9 @@
     state: TX
     district: 30
     party: Democrat
+    office: 2443 Rayburn House Office Building
+    address: 2443 Rayburn House Office Building Washington DC 20515-4330
+    phone: 202-225-8885
 - id:
     bioguide: Y000068
     govtrack: 457146
@@ -35862,6 +37155,9 @@
     state: TX
     district: 32
     party: Republican
+    office: 1229 Longworth House Office Building
+    address: 1229 Longworth House Office Building Washington DC 20515-4332
+    phone: 202-225-2231
 - id:
     bioguide: G000619
     govtrack: 457147
@@ -35879,6 +37175,9 @@
     state: TX
     district: 35
     party: Democrat
+    office: 1516 Longworth House Office Building
+    address: 1516 Longworth House Office Building Washington DC 20515-4335
+    phone: 202-225-4865
 - id:
     bioguide: B001329
     govtrack: 457148
@@ -35895,6 +37194,9 @@
     state: TX
     district: 38
     party: Republican
+    office: 1716 Longworth House Office Building
+    address: 1716 Longworth House Office Building Washington DC 20515-0001
+    phone: 202-225-5646
 - id:
     bioguide: T000496
     govtrack: 457149
@@ -35912,6 +37214,9 @@
     state: VA
     district: 1
     party: Democrat
+    office: 2430 Rayburn House Office Building
+    address: 2430 Rayburn House Office Building Washington DC 20515-4601
+    phone: 202-225-4261
 - id:
     bioguide: S001236
     govtrack: 457150
@@ -35929,6 +37234,9 @@
     state: VI
     district: 0
     party: Democrat
+    office: 2446 Rayburn House Office Building
+    address: 2446 Rayburn House Office Building Washington DC 20515-5500
+    phone: 202-225-1790
 - id:
     bioguide: M001251
     govtrack: 457151
@@ -35945,6 +37253,9 @@
     state: WA
     district: 4
     party: Republican
+    office: 1108 Longworth House Office Building
+    address: 1108 Longworth House Office Building Washington DC 20515-4704
+    phone: 202-225-5816
 - id:
     bioguide: B001330
     govtrack: 457152
@@ -35961,6 +37272,9 @@
     state: WI
     district: 1
     party: Democrat
+    office: 1530 Longworth House Office Building
+    address: 1530 Longworth House Office Building Washington DC 20515-4901
+    phone: 202-225-3031
 - id:
     bioguide: C001141
     govtrack: 457153
@@ -35978,6 +37292,9 @@
     state: WI
     district: 3
     party: Democrat
+    office: 1230 Longworth House Office Building
+    address: 1230 Longworth House Office Building Washington DC 20515-4903
+    phone: 202-225-5506
 - id:
     bioguide: A000384
     govtrack: 457154
@@ -35994,6 +37311,9 @@
     state: WI
     district: 7
     party: Republican
+    office: 1510 Longworth House Office Building
+    address: 1510 Longworth House Office Building Washington DC 20515-4907
+    phone: 202-225-3365
 - id:
     bioguide: G000616
     govtrack: 457155
@@ -36010,6 +37330,9 @@
     state: WY
     district: 0
     party: Republican
+    office: 1421 Longworth House Office Building
+    address: 1421 Longworth House Office Building Washington DC 20515-5000
+    phone: 202-225-2311
 - id:
     bioguide: ''
     fec:
