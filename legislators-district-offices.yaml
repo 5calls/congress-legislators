@@ -5902,8 +5902,7 @@
     zip: '67202'
     latitude: 37.6865773
     longitude: -97.3371211
-    fax: 316-269-9257
-    phone: 316-269-9259
+    phone: 316-269-9257
   - id: M000934-manhattan
     address: 1880 Kimball Ave
     suite: Suite 270
@@ -5915,13 +5914,11 @@
     fax: 785-587-0789
     phone: 785-539-8973
   - id: M000934-garden_city
-    address: 1511 East Fulton Terrace
-    suite: Suite 1511-2
+    address: 312 N. 8th Street
+    suite: Suite B
     city: Garden City
     state: KS
     zip: '67846'
-    latitude: 37.9648014
-    longitude: -100.8556417
     phone: 620-260-3025
 - id:
     bioguide: M001111
