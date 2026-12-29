@@ -13363,6 +13363,13 @@
     latitude: 61.2163912
     longitude: -149.904841
     phone: 907-921-6575
+  - id: B001323-fairbanks
+    address: 542 4th Avenue
+    suite: Suite 210
+    city: Fairbanks
+    state: AK
+    zip: '99701'
+    phone: 907-251-4560
 - id:
     bioguide: F000481
     govtrack: 456971
