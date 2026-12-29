@@ -11164,15 +11164,6 @@
     zip: 56401-3595
     latitude: 46.35587
     longitude: -94.20074
-    phone: 218-355-0862
-  - id: S001212-cambridge
-    address: 300 3rd Ave NE
-    building: Cambridge City Hall
-    city: Cambridge
-    state: MN
-    zip: 55008-1281
-    latitude: 45.57578
-    longitude: -93.22133
   - id: S001212-chisholm
     address: 316 W Lake St
     suite: Suite 7
@@ -11182,7 +11173,6 @@
     zip: 55719-3708
     latitude: 47.48942
     longitude: -92.88417
-    phone: 218-355-0726
   - id: S001212-hermantown
     address: 5094 Miller Trunk Hwy
     suite: Suite 900
@@ -11192,6 +11182,12 @@
     latitude: 46.83671
     longitude: -92.21649
     phone: 218-481-6396
+  - id: S001212-forest_lake
+    address: 1408 Lake Street South
+    building: Forest Lake City Hall
+    city: Forest Lake
+    state: MN
+    zip: '55025'
 - id:
     bioguide: S001213
     govtrack: 412836
