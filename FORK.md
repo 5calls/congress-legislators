@@ -41,6 +41,7 @@ git rebase --onto upstream/main upstream-base main
 git tag -f upstream-base upstream/main
 
 python test/are_files_linted.py && python test/validate.py
+python .github/check_5calls_data.py               # phones and IDs the API needs
 
 git push --force-with-lease origin main           # publishes
 git push origin archive/<date>
