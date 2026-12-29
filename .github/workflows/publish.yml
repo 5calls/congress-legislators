@@ -32,6 +32,7 @@ jobs:
       - run: pyflakes .
       - run: python test/are_files_linted.py
       - run: python test/validate.py
+      - run: python .github/check_5calls_data.py
 
       - name: Build JSON and CSV
         working-directory: scripts
