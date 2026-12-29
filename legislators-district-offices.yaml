@@ -2156,6 +2156,13 @@
     latitude: 40.766765
     longitude: -111.887138
     phone: 801-524-4380
+  - id: C001114-provo
+    address: 3601 N. University Ave
+    suite: Suite 250
+    city: Provo
+    state: UT
+    zip: '84604'
+    phone: 801-841-2665
 - id:
     bioguide: C001115
     govtrack: 412746
