@@ -1,0 +1,63 @@
+name: Validate and publish
+
+# 5 Calls only: this file must not be included in branches meant for upstream.
+#
+# Runs upstream's checks (the same ones as .circleci/config.yml) on every pull
+# request. On main it also builds the JSON and CSV files and deploys them to
+# GitHub Pages, where the 5 Calls API reads them. If a check fails, nothing is
+# deployed and the last good data stays live.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+
+      - run: python test/workout.py
+      - run: pyflakes .
+      - run: python test/are_files_linted.py
+      - run: python test/validate.py
+
+      - name: Build JSON and CSV
+        working-directory: scripts
+        run: python alternate_bulk_formats.py
+      - name: Collect the site
+        run: |
+          mkdir _site
+          cp *.yaml *.json *.csv _site/
+          git rev-parse HEAD > _site/version.txt
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    if: github.repository == '5calls/congress-legislators' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
