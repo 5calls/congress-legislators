@@ -705,6 +705,10 @@
     party: Democrat
     url: https://www.merkley.senate.gov
     rss_url: http://www.merkley.senate.gov/rss/
+    address: 531 Hart Senate Office Building Washington DC 20510
+    office: 531 Hart Senate Office Building
+    phone: 202-224-3753
+    contact_form: https://www.merkley.senate.gov/contact/
 - id:
     bioguide: R000122
     thomas: '00949'
@@ -815,6 +819,10 @@
     party: Democrat
     url: https://www.reed.senate.gov
     rss_url: https://www.reed.senate.gov//rss/feeds/?type=all
+    address: 728 Hart Senate Office Building Washington DC 20510
+    office: 728 Hart Senate Office Building
+    phone: 202-224-4642
+    contact_form: https://www.reed.senate.gov/contact/
 - id:
     bioguide: R000584
     thomas: '01896'
@@ -887,6 +895,10 @@
     state_rank: junior
     party: Republican
     url: https://www.risch.senate.gov
+    address: 483 Russell Senate Office Building Washington DC 20510
+    office: 483 Russell Senate Office Building
+    phone: 202-224-2752
+    contact_form: https://www.risch.senate.gov/contact/
 - id:
     bioguide: W000805
     thomas: '01897'
@@ -973,6 +985,10 @@
     party: Democrat
     url: https://www.warner.senate.gov
     rss_url: http://www.warner.senate.gov/public/?a=rss.feed
+    address: 703 Hart Senate Office Building Washington DC 20510
+    office: 703 Hart Senate Office Building
+    phone: 202-224-2023
+    contact_form: https://www.warner.senate.gov/public/index.cfm?p=Contact
 - id:
     bioguide: G000555
     thomas: '01866'
@@ -1144,6 +1160,10 @@
     party: Democrat
     url: https://www.coons.senate.gov
     rss_url: http://www.coons.senate.gov/rss/feeds/?type=all
+    address: 218 Russell Senate Office Building Washington DC 20510
+    office: 218 Russell Senate Office Building
+    phone: 202-224-5042
+    contact_form: https://www.coons.senate.gov/contact
 - id:
     bioguide: A000055
     thomas: '01460'
@@ -2481,6 +2501,10 @@
     state_rank: senior
     party: Republican
     url: https://www.capito.senate.gov
+    address: 170 Russell Senate Office Building Washington DC 20510
+    office: 170 Russell Senate Office Building
+    phone: 202-224-6472
+    contact_form: https://www.capito.senate.gov/contact/contact-shelley
   family:
   - name: Arch Alfred Moore Jr.
     relation: daughter
@@ -7863,6 +7887,10 @@
     state_rank: junior
     party: Democrat
     url: https://www.lujan.senate.gov
+    address: 498 Russell Senate Office Building Washington DC 20510
+    office: 498 Russell Senate Office Building
+    phone: 202-224-6621
+    contact_form: https://www.lujan.senate.gov/contact/
 - id:
     bioguide: L000562
     thomas: '01686'
@@ -8240,6 +8268,10 @@
     state_rank: junior
     party: Democrat
     url: https://www.markey.senate.gov
+    address: 255 Dirksen Senate Office Building Washington DC 20510
+    office: 255 Dirksen Senate Office Building
+    phone: 202-224-2742
+    contact_form: https://www.markey.senate.gov/contact
 - id:
     bioguide: M001163
     thomas: '01814'
@@ -15351,6 +15383,10 @@
     state_rank: junior
     party: Republican
     url: https://www.cotton.senate.gov
+    address: 326 Russell Senate Office Building Washington DC 20510
+    office: 326 Russell Senate Office Building
+    phone: 202-224-2353
+    contact_form: https://www.cotton.senate.gov/contact/contact-tom
 - id:
     govtrack: 412511
     bioguide: H001068
@@ -17939,6 +17975,10 @@
     state_rank: senior
     party: Democrat
     url: https://www.booker.senate.gov
+    address: 306 Hart Senate Office Building Washington DC 20510
+    office: 306 Hart Senate Office Building
+    phone: 202-224-3224
+    contact_form: https://www.booker.senate.gov/?p=contact
 - id:
     bioguide: C001101
     thomas: '02196'
@@ -20204,6 +20244,10 @@
     state_rank: junior
     party: Republican
     url: https://www.rounds.senate.gov
+    address: 716 Hart Senate Office Building Washington DC 20510
+    office: 716 Hart Senate Office Building
+    phone: 202-224-5842
+    contact_form: https://www.rounds.senate.gov/contact/email-mike
 - id:
     bioguide: K000388
     thomas: '02294'
@@ -22983,6 +23027,9 @@
     state_rank: junior
     party: Republican
     url: https://www.hern.senate.gov
+    address: 142 Hart Senate Office Building Washington DC 20510
+    office: 142 Hart Senate Office Building
+    phone: 202-224-4721
 - id:
     bioguide: M001206
     fec:
@@ -26487,6 +26534,10 @@
     state_rank: junior
     party: Democrat
     url: https://www.hickenlooper.senate.gov
+    address: 316 Hart Senate Office Building Washington DC 20510
+    office: 316 Hart Senate Office Building
+    phone: 202-224-5941
+    contact_form: https://www.hickenlooper.senate.gov/contact/
 - id:
     bioguide: H000601
     lis: S407
@@ -26529,6 +26580,10 @@
     state_rank: junior
     party: Republican
     url: https://www.hagerty.senate.gov
+    address: 251 Russell Senate Office Building Washington DC 20510
+    office: 251 Russell Senate Office Building
+    phone: 202-224-4944
+    contact_form: https://www.hagerty.senate.gov/email-me/
 - id:
     bioguide: M001212
     fec:
@@ -28455,6 +28510,10 @@
     state_rank: senior
     party: Democrat
     url: https://www.ossoff.senate.gov
+    address: 317 Hart Senate Office Building Washington DC 20510
+    office: 317 Hart Senate Office Building
+    phone: 202-224-3521
+    contact_form: https://www.ossoff.senate.gov/contact-us/
 - id:
     bioguide: W000790
     lis: S415
@@ -31479,6 +31538,10 @@
     state_rank: junior
     party: Republican
     url: https://www.ricketts.senate.gov
+    address: 139 Russell Senate Office Building Washington DC 20510
+    office: 139 Russell Senate Office Building
+    phone: 202-224-4224
+    contact_form: https://www.ricketts.senate.gov/contact/
 - id:
     bioguide: M001227
     fec:
